@@ -41,3 +41,49 @@ Dated documentary review at [inspected main](https://github.com/lostlight530/aut
 Native evidence: Stage L Q4 is IN_PROGRESS within its own milestone cadence; no daily Stage execution is required. Static Stage as-of is not a daily heartbeat.
 
 D7/D10/D14 retain their separate original identities; D14 is an as-of partial observation, not a full-day closure. D30 is not due at this observation. November remains open. Cloud delivery, numeric acceptance, dependency and retention are confirmed at the inspected revision; source-row custody does not by itself establish full semantic validity or a new runtime execution. Existing archive aliases are navigation only, not additional evidence or task credit.
+
+## 2026-11-30 Historical Audit vNext — forward navigation and acceptance correction
+
+Inspected [main b90c62ef62c2](https://github.com/lostlight530/auto-doc-engine/commit/b90c62ef62c2906b7b1750601ebec749a13d5c06) on November 30 Asia/Shanghai before natural-month close. Governance/navigation only; earlier snapshots remain historical.
+Authority: [docs/03-maintenance-and-audit/independent-gpt/README.md](https://github.com/lostlight530/auto-doc-engine/blob/b90c62ef62c2906b7b1750601ebec749a13d5c06/docs/03-maintenance-and-audit/independent-gpt/README.md) @ `0d1e10878f75533246eb547863925e30bd37932a`; [MANIFEST.yaml](https://github.com/lostlight530/auto-doc-engine/blob/b90c62ef62c2906b7b1750601ebec749a13d5c06/MANIFEST.yaml) @ `315e512d15323a9377a633b87dae407c79b7b5d4`; [maintenance/cadence.yaml](https://github.com/lostlight530/auto-doc-engine/blob/b90c62ef62c2906b7b1750601ebec749a13d5c06/maintenance/cadence.yaml) @ `6d91a878c1a6aae6e146e3d0e6aeb6abc8f1318a`. Current machine and owning contracts determine IDs, paths, cadence, producer and dependency.
+
+### Classification and identity
+| Primary archive class | Retained paths | Treatment |
+|---|---:|---|
+| `01-corrections-and-errata/` | 2 | existing class, retain bodies |
+| `02-document-audits/` | 1 | existing class, retain bodies |
+| `03-stage-and-period-audits/` | 1 | existing class, retain bodies |
+| `04-evidence-and-closure-ledgers/` | 0 | not present; no empty folder needed |
+| `05-maintenance-and-reconciliation/` | 0 | not present; no empty folder needed |
+| Whole archive including INDEX | 5 paths / 5 distinct blobs | not independent evidence count |
+
+01 corrects a specific fact/claim/reference; 02 audits document/source quality; 03 assesses a stage/period; 04 accounts for evidence/coverage/closure. Existing 05 or canonical maintenance owner lanes remain as-is. No forced symmetry, empty classes, duplicate bodies or invented dates.
+
+| Existing archived record | Exact blob | Disposition |
+|---|---|---|
+| [01-corrections-and-errata/2026-10-01--external-review-source-scope--correction.md](https://github.com/lostlight530/auto-doc-engine/blob/b90c62ef62c2906b7b1750601ebec749a13d5c06/historical-audits/01-corrections-and-errata/2026-10-01--external-review-source-scope--correction.md) | `54eb85bf271c7350a7301147a8ab783398b0368c` | specific interpretation/retention correction; not a new original task; RETAIN |
+| [01-corrections-and-errata/2026-11-01--a2-successor-retention-and-acceptance--reconciliation.md](https://github.com/lostlight530/auto-doc-engine/blob/b90c62ef62c2906b7b1750601ebec749a13d5c06/historical-audits/01-corrections-and-errata/2026-11-01--a2-successor-retention-and-acceptance--reconciliation.md) | `b3df6b7ed820f11bdace24ad4a18ac4e27d37804` | specific interpretation/retention correction; not a new original task; RETAIN |
+| [02-document-audits/2026-11-20--stage-l-source-version-and-output--document-audit.md](https://github.com/lostlight530/auto-doc-engine/blob/b90c62ef62c2906b7b1750601ebec749a13d5c06/historical-audits/02-document-audits/2026-11-20--stage-l-source-version-and-output--document-audit.md) | `b67f80a50bc7a4040737250e411b6ae175c069e4` | Stage L document/source-quality review; not Stage execution; RETAIN |
+| [03-stage-and-period-audits/2026-11-28--operational-run--audit.md](https://github.com/lostlight530/auto-doc-engine/blob/b90c62ef62c2906b7b1750601ebec749a13d5c06/historical-audits/03-stage-and-period-audits/2026-11-28--operational-run--audit.md) | `451103d95d56a69b29ecd1c9ab756a6e37d2289d` | operational-run independent review, not a D30 or producer run; RETAIN |
+
+No duplicate archive blobs or naming violation found in these classified records. No physical rename; canonical original A1/A2 remain under maintenance/frontier-research/annotations/. D tasks remain separately owned under maintenance/; preserve both D14 historical records until their original identities/relations are resolved, not by filename alone.
+- [maintenance/2026-10-02-september-d30-independent-gpt-audit.md](https://github.com/lostlight530/auto-doc-engine/blob/b90c62ef62c2906b7b1750601ebec749a13d5c06/maintenance/2026-10-02-september-d30-independent-gpt-audit.md) @ `6f4771aee01f71b466da831ce0b6c328ca3ddc8d` — retained periodic/forward owner locator; does not imply a new D run.
+- [maintenance/2026-10-14-d14-pattern-formation-audit.md](https://github.com/lostlight530/auto-doc-engine/blob/b90c62ef62c2906b7b1750601ebec749a13d5c06/maintenance/2026-10-14-d14-pattern-formation-audit.md) @ `91db4c4edd16da910a6d4c673bcfbf420c1b430b` — retained periodic/forward owner locator; does not imply a new D run.
+- [maintenance/2026-10-14-d14-pattern-formation.md](https://github.com/lostlight530/auto-doc-engine/blob/b90c62ef62c2906b7b1750601ebec749a13d5c06/maintenance/2026-10-14-d14-pattern-formation.md) @ `ef8bf41e13eb51a87f8713065af3b0c4342858c0` — retained periodic/forward owner locator; does not imply a new D run.
+- [maintenance/2026-11-08-d7-operational-continuity.md](https://github.com/lostlight530/auto-doc-engine/blob/b90c62ef62c2906b7b1750601ebec749a13d5c06/maintenance/2026-11-08-d7-operational-continuity.md) @ `7ee067723f02f400596c49db43c3b3abcb325799` — retained periodic/forward owner locator; does not imply a new D run.
+- [maintenance/2026-11-10-d10-drift-contract-reconciliation.md](https://github.com/lostlight530/auto-doc-engine/blob/b90c62ef62c2906b7b1750601ebec749a13d5c06/maintenance/2026-11-10-d10-drift-contract-reconciliation.md) @ `612d398fb7fbed70439c5b9049967893bd175334` — retained periodic/forward owner locator; does not imply a new D run.
+- [maintenance/2026-11-14-d14-pattern-formation-audit.md](https://github.com/lostlight530/auto-doc-engine/blob/b90c62ef62c2906b7b1750601ebec749a13d5c06/maintenance/2026-11-14-d14-pattern-formation-audit.md) @ `920ec97519b7e4cc39000588b0637d89c8a09332` — retained periodic/forward owner locator; does not imply a new D run.
+
+### November 30 original acceptance
+| Identity | Final original PR / merge | Canonical body / bounded coverage |
+|---|---|---|
+| Independent A1 (Nov 1–29 cutoff) | [#287](https://github.com/lostlight530/auto-doc-engine/pull/287), +117/−0, head `9bed03682d419d5cf6218956c3f47e437befe964`, merge `4e6bc196fb51b36559de35b585408096ebabf592` | [maintenance/frontier-research/annotations/2026-11-30_A1_STAGE_SOURCE_CONTENT.md](https://github.com/lostlight530/auto-doc-engine/blob/b90c62ef62c2906b7b1750601ebec749a13d5c06/maintenance/frontier-research/annotations/2026-11-30_A1_STAGE_SOURCE_CONTENT.md) @ `585e634c0c3adf2a4fa952cc461a70a2b9eef868`; 81 path rows, 81 distinct listed blobs; numeric MET, merged, retained |
+| Independent A2 (Nov 1–30 as-of) | [#288](https://github.com/lostlight530/auto-doc-engine/pull/288), +113/−0, head `4e82bb7adab061452c8bd1822226f9ab99b56596`, merge `b90c62ef62c2906b7b1750601ebec749a13d5c06` | [maintenance/frontier-research/annotations/2026-11-30_A2_MONTH_RELATION.md](https://github.com/lostlight530/auto-doc-engine/blob/b90c62ef62c2906b7b1750601ebec749a13d5c06/maintenance/frontier-research/annotations/2026-11-30_A2_MONTH_RELATION.md) @ `775b5d2d2a689bf76b5f20605a40ff64f1b0044b`; 82 path rows, 82 distinct listed blobs; numeric MET, merged, retained |
+Actual final PR file-list blob and additions match retained bodies. A2 base equals original A1 merge; created 2026-11-30T02:25:34Z after A1 merged 2026-11-30T02:20:03Z. A1 81/81 exact at cutoff `2ce408965999a31d358560868fa54c9032b20213`; A2 82/82 exact at inspected main. Genuine custody/relations present, full semantic/scientific revalidation PARTIAL. Oct31 original NOT_MET, successor MET, cleanup and Nov1 reconciliation remain separately accounted above; no retroactive credit.
+
+### Native / execution / period boundary
+Native engineering maintenance #286 advances explicit calendar status and document reconciliation; this is not a new Stage run. Stage L Q4 follows its separate milestone cadence. Date-only calendar-month-close is not a natural-month FINAL or a reopened August Stage. Thirty Weekly canonical paths and ten dated maintenance bodies screened by producer; seven date classifier cases are a shared transcribed run, not three native runs. Historical October final/November full-month execution UNKNOWN; native checker/CLI/converter/runtime NOT_EXECUTED. Conversion, artifact lineage and actual receiver acceptance remain separate.
+Revision-matched main Actions in first 10 runs: none returned (not CI PASS). Native checker, external replay and independent Human Review NOT_EXECUTED here.
+D7/D10/D14/D30 retain their separate windows and receipts; D30 full-day and November FINAL NOT_DUE at Nov30 morning cut; W48 closed, W49 open. Missing receipt is not proof of non-execution. Preserve NOT_EXECUTED, NOT_COMPUTED, BLOCKED and UNKNOWN. Next trigger actual legal cutoff, fresh main and actual evidence. Overall PARTIAL; documentary delivery verified, not full runtime or cross-repository reference proof.
+
+INDEX only. Original bodies/paths unchanged; no A1/A2 additions or new audit credit. Draft delivery/retention pending maintainer review.
