@@ -337,3 +337,16 @@ Historical `FRONTIER_ALIGNMENT.md`, the August stage-maintenance index, and earl
 The machine-readable `MANIFEST.yaml` temporal `as_of` is intentionally not advanced solely for this narrative maintenance pass; its declared semantics are last explicit calendar-state reconciliation, not maintenance heartbeat.
 
 No Stage I, runtime result, reproduction result, or scientific-validity upgrade is created.
+
+## October–November maintenance reconciliation — 2026-11-30 (as-of)
+
+Observation: 2026-11-30T00:04:52.635Z (UTC), logical date 2026-11-30 Asia/Shanghai; inspected main `2ce408965999a31d358560868fa54c9032b20213`. This is an explicit current calendar-state reconciliation, not a daily heartbeat or a replay of historical maintenance.
+
+- The date-only classifier in `core/maintenance_cadence.py` labels 2026-10-31 and 2026-11-30 `calendar-month-close`, and 2026-11-01 / 2026-12-01 `month-to-date`. The current temporal fields in MANIFEST are aligned to the November 30 date label. The August stage-close fields and capability calibration are preserved.
+- October calendar window has elapsed; October historical execution completeness is UNKNOWN where original receipts are unavailable. November natural-month FINAL remains NOT_DUE at this morning observation (before 2026-12-01T00:00:00+08:00). A last-day calendar label is not a completed monthly audit or full-day execution receipt.
+- Daily: closed-PR metadata from the October–November window includes [#184](https://github.com/lostlight530/auto-doc-engine/pull/184), [#194](https://github.com/lostlight530/auto-doc-engine/pull/194), [#254](https://github.com/lostlight530/auto-doc-engine/pull/254). These are delivery evidence, not a per-day execution ledger. Missing original external runner receipts are EXECUTION_NOT_OBSERVED, not a reconstructed PASS or FAILED.
+- Weekly: all 30 configured canonical paths were present in the pinned nontruncated tree; this is path inventory, not full semantic validation. The 10 dated first-level maintenance documents in this window were retrieved and their scope/identity screened. D7/D10/D14 and the November 28 operational audit retain their original independent audit roles and cutoffs, and are not counted as native Weekly or Monthly execution.
+- Monthly: retain [October month-open](../../maintenance/OCTOBER_OPEN_RECONCILIATION_2026_10_01.md) and [temporal semantics reconciliation](../../maintenance/TEMPORAL_AS_OF_SEMANTICS_RECONCILIATION_2026_10_04.md) as original observations. The current calendar state is reconciled here rather than rewriting those dated records. October final execution and November full-month execution are not established by this inventory.
+- Verification: GitHub state, canonical path inventory, dated-record identity screening and current source/contract reading executed; seven cases executed once against the shared transcribed date classifier in Python 3.13.5 (exit 0), not three native checker runs. Full checkout blocked by DNS in the execution environment; native checker, suite, CLI, compiler/runtime and scientific reproduction NOT_EXECUTED. Overall PARTIAL_VERIFIED.
+
+No new historical Daily, Weekly or Monthly records, A1/A2 output, Stage research, scientific result or merge receipt is implied by this correction. Artifact identity and lineage do not establish scientific validity.
