@@ -1,5 +1,11 @@
 # Research document Tool / CLI / Agent console
 
+## Dependency failure contract / 依赖不可用
+
+Lazy-import failures return `status=error`, `result=null`, and `error.code=DEPENDENCY_UNAVAILABLE` from `execute_tool_call`. No package installation, provider call or domain success is inferred. Tool discovery remains available independently of a particular tool's runtime dependencies.
+
+工具依赖无法导入时返回结构化失败，不自动安装依赖或把环境缺失标成研究成功
+
 ## 中文技术对应 / Chinese technical reading
 
 **实际对象 / Owning subject:** 本地 CLI 工具入口采用显式 allowlist 和参数合同，不等于 MCP 服务、网络代理、shell 任意执行或无条件授权
