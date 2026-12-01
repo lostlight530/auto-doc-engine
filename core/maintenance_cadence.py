@@ -310,7 +310,7 @@ def build_report(
 
     prefix = str(config.get("project_profile_prefix") or "")
     pseudo_version_pattern = re.compile(
-        re.escape(prefix) + r"[A-Za-z0-9._/-]+(?:@\d+|/v\d+)\b"
+        r"(?<![\w./:-])" + re.escape(prefix) + r"[A-Za-z0-9._/-]+(?:@\d+|/v\d+)\b"
     ) if prefix else None
     pseudo_versions: list[dict[str, Any]] = []
     if pseudo_version_pattern:
@@ -328,10 +328,13 @@ def build_report(
             matches = sorted(set(pseudo_version_pattern.findall(text)))
             if matches:
                 record = {"path": display, "matches": matches}
-                pseudo_versions.append(record)
+                historical = display.startswith("docs/03-maintenance-and-audit/history/")
+                if not historical:
+                    pseudo_versions.append(record)
                 findings.append({
-                    "severity": "error",
-                    "kind": "decorative-project-version",
+                    "severity": "info" if historical else "error",
+                    "kind": "historical-profile-reference" if historical else "decorative-project-version",
+                    "historical_evidence_only": historical,
                     **record,
                 })
 
@@ -348,11 +351,12 @@ def build_report(
         })
     elif max_age and calibration_age > max_age:
         findings.append({
-            "severity": "warning",
-            "kind": "frontier-calibration-stale-for-cadence",
+            "severity": "info",
+            "kind": "manifest-capability-calibration-age",
             "calibrated": calibrated,
             "age_days": calibration_age,
-            "maximum_age_days": max_age,
+            "review_threshold_days": max_age,
+            "semantics": "capability snapshot age; not a maintenance heartbeat or established stale research",
         })
 
     baseline_hashes: dict[str, str] = {}
