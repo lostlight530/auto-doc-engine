@@ -54,6 +54,8 @@ Do not create a branch, file, commit, issue, or PR merely to prove write access.
 
 ## Temporal `as_of` semantics
 
+The scanner reports age of the Manifest capability-calibration snapshot as informational context, not proof of stale maintenance or stale research. The configured `calibration_max_age_days` is an advisory review threshold for that age, not a deadline requiring the capability date to advance. Missing or future calibration dates remain warnings. A current internal profile counter remains an error; profile text in the preserved history subtree is separately reported as a historical reference, not an active-profile violation.
+
 Two date surfaces are intentionally distinct:
 
 - runtime scanner/report `as_of` is the execution observation date, or the caller-supplied `--as-of` date;
