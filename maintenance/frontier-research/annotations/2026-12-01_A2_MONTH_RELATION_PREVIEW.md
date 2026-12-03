@@ -1,5 +1,7 @@
 # Independent A2 preview — auto-doc-engine December month-to-date relations
 
+> Reader clarification — 2026-12-03: the preview/pending wording below describes original authoring time. The same original [A2 PR #297](https://github.com/lostlight530/auto-doc-engine/pull/297) subsequently merged at 2026-12-01T05:19:33Z, merge `c5e5eb2a04242be778d02ee748c0325143ee21bf`. Its retained post-A1 reconciliation governs the later dependency state; merge is not scientific reproduction or independent Human Review. Filename, original text and earlier execution limits are retained.
+
 - Repository: lostlight530/auto-doc-engine
 - Logical and actual review date: 2026-12-01 Asia/Shanghai
 - Author: Codex, maintainer-requested Independent review; not a Native producer replay
