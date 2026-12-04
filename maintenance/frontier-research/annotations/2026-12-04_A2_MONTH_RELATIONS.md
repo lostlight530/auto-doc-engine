@@ -102,11 +102,9 @@ Each entry records current main identity and its relation to today's A1 input cu
 
 ## Counterevidence and period decisions
 
-- Source publisher count is not the number of files, languages, tasks or repositories citing it.
-- New MCP documents concern verifiable principal and repeatable-effect contracts, not newly observed host adoption.
-- Repeated local controls add a dated observation, not a new independent mechanism or scientific reproduction.
-- A nonempty named memory selfcheck is scoped to that memory store; equal counts do not establish persistent continuity.
-- KL, topology, documentary validation, CodeQL and delivery check different predicates.
+- Dec01 maintenance fixes release-link/profile matching and treats capability-calibration age as information. Dec03 configured scans record error0/warning0/info1; they do not measure converter behavior or refresh calibration.
+- Dec04 has no new Stage owner output in this A2. Inherited Stage L evidence establishes only the recorded artifact/converter scope, not new document conversion, lineage completeness or publication validity. Q4 Stage L remains in progress, not a calendar-month final.
+- Next evidence: exact converter/version, input/output artifact digests, actual command/exit and assertion-basis trace. An unchanged blob permits custody inheritance, not scientific acceptance.
 - W49 Nov30–Dec06 remains OPEN; current closed-week settlement is NOT_DUE.
 - December natural month and Dec01–15 semimonthly FINAL are NOT_DUE.
 - December D7/D10/D14/D30 windows have not reached their cutoffs; no manufactured audit credit.
@@ -115,12 +113,12 @@ Each entry records current main identity and its relation to today's A1 input cu
 
 ## Seven-axis acceptance at authoring
 
-- TASK_COMPLETENESS: refreshed declared December corpus and accepted today's owner outputs; scientific coverage remains explicitly scoped.
-- NUMERIC_GATE: this original A2 independently requires final GitHub additions >=100; no cross-PR aggregation.
+- TASK_COMPLETENESS: refreshed declared December corpus and accepted today's owner outputs; exact-blob custody does not independently prove an exhaustive source denominator or semantic correctness. Scientific coverage remains explicitly scoped.
+- NUMERIC_GATE: at authoring, final additions were pending; original [#304](https://github.com/lostlight530/auto-doc-engine/pull/304) later merged with 131 GitHub additions (MET). Later revisions do not contribute to the original gate.
 - SEMANTIC_QUALITY: source custody, concrete accepted-output links and evidence boundaries; no invented claims or experiments.
 - DEPENDENCY: MET, actual original A1 merge and current-main full-content fresh read.
-- DELIVERY: candidate at authoring; final head, actual merge and additions retained separately after delivery.
-- MAIN_RETENTION: inputs refreshed; this new A2 requires post-merge verification.
+- DELIVERY: candidate at authoring; original [#304](https://github.com/lostlight530/auto-doc-engine/pull/304) subsequently merged. Original accepted snapshot: [merge version](https://github.com/lostlight530/auto-doc-engine/blob/883dc381cbd2dd259d8c0a0d5595b2da834ab3dc/maintenance/frontier-research/annotations/2026-12-04_A2_MONTH_RELATIONS.md). This Dec04 in-place documentary refinement preserves that historical version and creates no new task credit.
+- MAIN_RETENTION: inputs refreshed at authoring; the original A2 was subsequently read in main. This proposed revision requires its own post-merge readback.
 - EXECUTION_VALIDATION: actual source/custody/native records only; absent CI is not CI PASS.
 
 ## Risk, rollback and next trigger
