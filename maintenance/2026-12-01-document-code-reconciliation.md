@@ -43,3 +43,34 @@ No Native Stage credit, A1/A2 audit credit, new research conclusion or experimen
 No Actions, scheduling, dependencies, lockfiles, formal research data, historical documents or accepted experiment results changed
 Real release links stay unchanged
 Rollback is a normal revert of this bounded code/report commit, with historical evidence retained
+
+## Dec05 follow-up — five-day maintenance evidence and targeted lexical control
+
+ChatGPT cloud reviewer, 2026-12-05; continuation of original maintenance [#295](https://github.com/lostlight530/auto-doc-engine/pull/295), not a rewrite of its Dec01 execution. Prior cloud #302/#305 documented month relations and bounded acceptance; no new audit is created here.
+
+| Logical date | Retained evidence and interpretation |
+| --- | --- |
+| Dec01 | Original report above: configured daily/weekly/monthly exit1 before correction, exit0 after; error0/warning0/info1. |
+| Dec02 | [#299](https://github.com/lostlight530/auto-doc-engine/pull/299) preview reports three scans exit0; independent raw receipt UNKNOWN. |
+| Dec03 | [#301](https://github.com/lostlight530/auto-doc-engine/pull/301) records configured daily/weekly/monthly scans exit0, error0/warning0/info1. |
+| Dec04 | [#304](https://github.com/lostlight530/auto-doc-engine/pull/304) retains Dec01 repair and Stage L sources, no new Stage output; no additional scanner execution inferred from file custody. |
+| Dec05 | [#307](https://github.com/lostlight530/auto-doc-engine/pull/307) reports daily --as-of 2026-12-05 exit0, stderr empty, error0/warning0/info1. |
+
+Current pinned [scanner](https://github.com/lostlight530/auto-doc-engine/blob/958e76d3f8800cdad10a5a7e7451c5ac8644d0fa/core/maintenance_cadence.py) blob 90d2871d0218e2b1c5c1c41579777fafdc2755f2, [cadence configuration](https://github.com/lostlight530/auto-doc-engine/blob/958e76d3f8800cdad10a5a7e7451c5ac8644d0fa/maintenance/cadence.yaml) blob 6d91a878c1a6aae6e146e3d0e6aeb6abc8f1318a. The CLI exits 1 for error findings, not for every warning/info. Historical profile classification depends on the preserved history path; a caller-supplied as-of date is not an independent clock. Manifest calibration age is informational, not a daily heartbeat or fresh capability measurement. The configured August stage calendar is not Q4 Stage L closure.
+
+Actual separate lexical control at 2026-12-05T06:29:53.433810Z, Python 3.13.5: transcribed the current shared expression r"(?<![\\w./:-])" + re.escape(prefix) + r"[A-Za-z0-9._/-]+(?:@\\d+|/v\\d+)\\b", using prefix auto-doc-engine/. This executes only Python regex search, not the repository scanner or path classification.
+
+| Constructed input | Observed match |
+| --- | --- |
+| auto-doc-engine/fixture@1 | true |
+| auto-doc-engine/fixture/v2 | true |
+| https://github.com/lostlight530/auto-doc-engine/releases/tag/2026-08-31 | false |
+| x-auto-doc-engine/fixture@1 | false |
+| auto-doc-engine/fixture | false |
+| backtick-quoted auto-doc-engine/fixture@1 | true |
+
+Six assertions passed, process exit0. These are authored lexical examples, not exhaustive parser/path-containment verification. Shared expression across three repositories is one family of controls, not three independent scientific reproductions.
+
+Artifact lineage boundary: the assertion-basis contract distinguishes artifact identity, declared lineage, claim support and coverage. A structurally valid generated document may drop a claim-to-source link while the maintenance scanner still exits zero. Proposed negative control: pin source input, Pandoc/uv/converter version, actual output bytes, sidecar and claim mapping; deliberately remove a required source link and measure retained mapping rather than mere file existence or a matching artifact digest. Converter behavior, output fidelity and scientific validity were not executed by this supplement. Owning [assertion-basis contract](https://github.com/lostlight530/auto-doc-engine/blob/958e76d3f8800cdad10a5a7e7451c5ac8644d0fa/docs/02-examples-and-contracts/ASSERTION_BASIS_AND_COVERAGE.md) blob 9cac554ad4b4e39998cba4f7904d4f6d35cf57e0.
+
+Current disposition: original repair retained; no new confirmed code defect from this targeted control. Full scanner, Stage experiments, external toolchains and scientific verification NOT_EXECUTED in the cloud follow-up. No Manifest bump, new Stage, periodic acceptance or new A1/A2 credit. Preserve original failures, dates and original PR statistics.
