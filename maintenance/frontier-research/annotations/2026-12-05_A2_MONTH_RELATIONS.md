@@ -160,24 +160,3 @@ No rewrite of sealed archive, source history, Jules PR, dependencies, Actions, p
 A2 acceptance and current main retention must be rechecked after its own last write and merge.
 Risk: documentary interpretation remains bounded by named objects and source populations.
 Rollback: normally revert this exact focused delivery; do not force-push or rewrite historical commits.
-
-## Same-day cloud refinement — maintenance receipt versus artifact lineage
-
-Supplement producer: ChatGPT cloud reviewer; original A2, date window and original PR #307 acceptance remain unchanged. This is a source-bound clarification in the existing annotation, not a new Stage, A2 or audit.
-
-Pinned source inspection at main 958e76d3f8800cdad10a5a7e7451c5ac8644d0fa:
-- [core/maintenance_cadence.py](https://github.com/lostlight530/auto-doc-engine/blob/958e76d3f8800cdad10a5a7e7451c5ac8644d0fa/core/maintenance_cadence.py), blob 90d2871d0218e2b1c5c1c41579777fafdc2755f2: main returns failure on error count, not on every warning/info; --as-of may be caller-supplied; report writing requires an output path.
-- [maintenance/cadence.yaml](https://github.com/lostlight530/auto-doc-engine/blob/958e76d3f8800cdad10a5a7e7451c5ac8644d0fa/maintenance/cadence.yaml), blob 6d91a878c1a6aae6e146e3d0e6aeb6abc8f1318a: configured stage identifies the historical August window; the configuration explicitly distinguishes manifest reconciliation date from runtime observation date.
-- [Assertion Basis & Audit Coverage](https://github.com/lostlight530/auto-doc-engine/blob/958e76d3f8800cdad10a5a7e7451c5ac8644d0fa/docs/02-examples-and-contracts/ASSERTION_BASIS_AND_COVERAGE.md), blob 9cac554ad4b4e39998cba4f7904d4f6d35cf57e0: artifact identity, lineage, assertion basis, coverage and reproduction are separate evidence dimensions.
-
-| Receipt dimension | Dec05 interpretation |
-| --- | --- |
-| Original cadence scan | Producer-reported exit0, error0, warning0, info1; retained |
-| Manifest age | Informational calibration, not a fresh heartbeat |
-| Historical stage status | Configured calendar window, not Q4 Stage L closure |
-| Artifact lineage | Requires actual input/output/sidecar identities, not scanner result |
-| Converter scientific fidelity | NOT_EXECUTED / NOT_ESTABLISHED in cloud supplement |
-
-Counterexample for future Stage L retest: the cadence scanner can return zero errors while a generated document drops a claim-to-source link. A valid Markdown/PDF artifact or matching lineage record can still contain an unsupported assertion. Pin source input, converter version, actual output bytes, sidecar and claim mapping; compare expected and observed retained links with a deliberate missing-link negative control.
-
-Current source inspection adds a concrete scope boundary; no reproduced defect calls for code or canonical contract changes. No new conversion, checker execution, Stage closure, scientific validation or research credit.
