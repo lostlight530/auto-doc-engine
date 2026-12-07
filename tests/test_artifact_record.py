@@ -7,6 +7,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 from core.artifact_record import build_artifact_record, write_artifact_record
 from core.ro_crate import write_ro_crate, sha256_file
@@ -22,6 +23,42 @@ class TestArtifactRecordOutput(unittest.TestCase):
         self.root = Path(self.temp.name)
         self.source = self.root / "research.md"
         self.source.write_text("# Original research\n", encoding="utf-8")
+
+    def test_sync_record_keeps_missing_requested_targets(self):
+        from core.sync import SyncEngine
+
+        engine = SyncEngine(str(self.root / "missing.yaml"))
+        requested = ["docx", "markdown"]
+        with patch.object(engine, "check_availability", side_effect=lambda target: target == "markdown"):
+            results = engine.sync(
+                str(self.source), requested, str(self.root / "mixed"),
+                emit_artifact_record=True,
+            )
+        self.assertTrue(results["docx"].startswith("ERROR:"))
+        self.assertEqual(requested, ["docx", "markdown"])
+        record = json.loads(Path(results["artifact_record"]).read_text(encoding="utf-8"))
+        context = record["lineage"]["execution_context"]
+        self.assertEqual(context["requested_targets"], ["docx", "markdown"])
+        self.assertFalse(context["fallback_used"])
+        self.assertEqual([item["kind"] for item in record["derivatives"]], ["markdown"])
+
+    def test_sync_fallback_record_preserves_configured_target_order(self):
+        from core.sync import SyncEngine
+
+        config = self.root / "targets.yaml"
+        config.write_text("targets: [docx, html, markdown]\n", encoding="utf-8")
+        engine = SyncEngine(str(config))
+        with patch.object(engine, "check_availability", side_effect=lambda target: target == "markdown"):
+            results = engine.sync_with_fallback(
+                str(self.source), output_dir=str(self.root / "fallback"),
+                emit_artifact_record=True,
+            )
+        self.assertTrue(results["docx"].startswith("WARN:"))
+        record = json.loads(Path(results["artifact_record"]).read_text(encoding="utf-8"))
+        context = record["lineage"]["execution_context"]
+        self.assertEqual(context["requested_targets"], ["docx", "html", "markdown"])
+        self.assertTrue(context["fallback_used"])
+        self.assertEqual([item["kind"] for item in record["derivatives"]], ["html", "markdown"])
 
     def test_rejects_source_and_derivative_collisions(self):
         derivative = self.root / "research.html"

@@ -147,6 +147,16 @@ assertion basis != external verification
 assertion basis != truth
 ```
 
+## Sync request and output evidence / 同步请求与产物证据
+
+For records emitted by the sync engine, `lineage.execution_context.requested_targets` contains the effective requested list in its original order, whether supplied by the caller or selected by configuration. In contrast, `derivatives` describes only successful local outputs actually present on disk. For example, a `[docx, html, markdown]` request can produce just `html` and `markdown` when Pandoc is unavailable and HTML fallback is used. Per-target errors and warnings stay in the sync result, and no artifact record is emitted when there is no successful derivative.
+
+同步引擎记录的是调用者传入或配置选定的完整目标列表，保留原顺序，失败或跳过的目标不会从 `requested_targets` 消失；`derivatives` 只描述实际存在的成功产物。例如没有 Pandoc 时，请求 `[docx, html, markdown]` 仍完整保留，但回退分支的产物仅为 HTML 和 Markdown；逐目标错误与警告仍由同步结果返回，没有成功产物时不生成记录
+
+Keeping invocation inputs separate from output artifacts follows the distinction in [SLSA v1.2 Build Provenance](https://slsa.dev/spec/v1.2/build-provenance) between build parameters and output subjects. This local record is not a SLSA attestation, converter verification, or evidence of independent reproduction.
+
+参照 [SLSA v1.2 Build Provenance](https://slsa.dev/spec/v1.2/build-provenance) 对调用参数与输出主体的区分；本地记录不是 SLSA 证明，也不证明转换器验证或独立复现
+
 ## Process disclosure
 
 The record preserves

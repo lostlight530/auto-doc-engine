@@ -128,3 +128,7 @@ The dated 2026-10-19 research and source-selection sections above remain histori
 - Preserve October 19 source/review claims and older Stage artifacts as dated history. Any newly proven contradiction requires a forward correction with a source and a logical timestamp, never a retroactive author or quarter rewrite.
 
 **Scope of this README update:** current navigation and collision-safe recovery only; no code, template, source register, stage synthesis, or underlying research result is changed.
+
+## Retrospective continuation / 后续回顾
+
+- [November 2026 reconstruction / 十一月历史重建](stage-l-2026-q4/MONTH_2026_11_RECONSTRUCTION.md) — `SOURCE_BOUNDED` retrospective prepared 2026-12-07; preserves the October selected-source register and does not close Stage L / 12 月 7 日回顾性重建，保留十月原始选源，不关闭 L 阶段
