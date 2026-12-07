@@ -142,6 +142,7 @@ class SyncEngine:
         output_dir: Path,
         results: Dict[str, str],
         *,
+        requested_targets: List[str],
         fallback_used: bool,
     ) -> None:
         config = self.config.get("artifact_record", {})
@@ -160,7 +161,7 @@ class SyncEngine:
                 configuration_ref=configuration_ref,
                 reproducibility_level=level,
                 execution_context={
-                    "requested_targets": list(derivatives),
+                    "requested_targets": list(requested_targets),
                     "fallback_used": bool(fallback_used),
                     "pandoc_executable": self._pandoc_command(),
                     "external_converter_verification": False,
@@ -282,7 +283,9 @@ class SyncEngine:
             else emit_artifact_record
         )
         if should_emit_artifact:
-            self._emit_artifact_record(source, destination, results, fallback_used=False)
+            self._emit_artifact_record(
+                source, destination, results, requested_targets=targets, fallback_used=False,
+            )
 
         ro_config = self.config.get("research_object", {})
         should_emit = bool(ro_config.get("emit_ro_crate", False)) if emit_ro_crate is None else emit_ro_crate
@@ -343,6 +346,7 @@ class SyncEngine:
                 source,
                 Path(output_dir),
                 results,
+                requested_targets=targets,
                 fallback_used=fallback_used,
             )
 
