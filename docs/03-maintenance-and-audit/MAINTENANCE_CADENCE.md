@@ -98,7 +98,7 @@ Required behavior:
 - correct demonstrated source, contract, profile, configuration, or documentation drift;
 - preserve historical consolidation snapshots and historical PR/task prose;
 - keep unknown provider/model/version/source/review values unknown;
-- preserve stable project-owned profile identifiers without decorative versions;
+- preserve stable project-owned profile identifiers without decorative versions; a version-like directory segment followed by `/` is part of a path, not a standalone profile counter;
 - treat coding-agent task/PR prose as proposal or delivery metadata unless current repository evidence independently supports the claim;
 - record checks actually executed separately from checks merely available;
 - create at most one bounded final Draft PR when a real repair exists.

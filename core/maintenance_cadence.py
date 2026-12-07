@@ -310,7 +310,7 @@ def build_report(
 
     prefix = str(config.get("project_profile_prefix") or "")
     pseudo_version_pattern = re.compile(
-        r"(?<![\w./:-])" + re.escape(prefix) + r"[A-Za-z0-9._/-]+(?:@\d+|/v\d+)\b"
+        r"(?<![\w./:-])" + re.escape(prefix) + r"[A-Za-z0-9._/-]+(?:@\d+|/v\d+)\b(?!/)"
     ) if prefix else None
     pseudo_versions: list[dict[str, Any]] = []
     if pseudo_version_pattern:
