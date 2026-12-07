@@ -1,0 +1,51 @@
+# 2026-Q4 / 11 — What a document run can actually prove / 十一月历史重建
+
+## Time and method / 时间与方法
+
+- Repository / 仓库: `lostlight530/auto-doc-engine`
+- Event window / 事件窗口: `[2026-11-01T00:00:00+08:00, 2026-12-01T00:00:00+08:00)`, Asia/Shanghai
+- Reconstruction date / 回顾日期: `2026-12-07`; month-end first-parent anchor / 月末主线锚点: [`998d2701a522073ad9c7a51a122e945860261cc9`](https://github.com/lostlight530/auto-doc-engine/commit/998d2701a522073ad9c7a51a122e945860261cc9)
+- Design / 类型: `RETROSPECTIVE / SOURCE_BOUNDED`; selected upstream publisher records, retained repository source and original PR diffs; not an exhaustive ecosystem search / 选取上游原始发布记录，并对照仓库保留的源码与原始 PR 差分，不是全领域穷举
+- Stage L remains `IN_PROGRESS / QUARTER_OPEN`; the [October reconstruction](MONTH_2026_10_RECONSTRUCTION.md) and [original selected-source register](SOURCE_OBJECT_REGISTER.md) retain their October 19 cutoff / L 阶段仍在进行，十月重建和原始选源表的截止点保留为 10 月 19 日
+
+## The story / 这一月的主线
+
+October asked how upstream changes could alter either a citation-bearing document or the environment that made it. November made the question operational: **what evidence survives between asking for a document, producing bytes, writing metadata, and handing the package to the next tool?** The month did not supply a single end-to-end answer. It exposed separate boundaries where a narrower claim could be justified.
+
+十月留下两个问题：转换器是否会改变成品里的引文，环境工具是否会改变实际运行的解释器；十一月把问题推进到工程现场：**从请求生成、得到输出，到写入元数据、交给下一工具，每一步究竟留下了什么可以核对的证据？** 这一月没有给出一个贯通全链路的成功结论，但把几个可以独立验证的边界划清了
+
+### Nov 5 — Document the handoff, not just the producer / 先明确交接，而非只记录生产者
+
+[#209](https://github.com/lostlight530/auto-doc-engine/pull/209) added an explicit Python 3.13 dependency snapshot and a contract-test fixture for artifact-record and lineage handoffs. The file pins versions, but declares that it supplies neither wheel hashes nor a platform lock. A fixture can check identity/reference preservation and still say nothing about whether a receiver reproduced the paper or accepted its conclusions. This is the useful starting point: dependency declaration, observed environment, and scientific acceptance are three different records.
+
+[#209](https://github.com/lostlight530/auto-doc-engine/pull/209) 补进 Python 3.13 依赖快照和 artifact-record、lineage 的交接测试样例；快照给出版本，不提供 wheel 哈希或平台锁定；样例能验证身份和引用是否保留，不能证明接收方复跑了论文，更不能证明其接受论文结论；从这里开始，依赖声明、运行环境和科研验收应分别取证
+
+### Nov 12 — The same converter version can see different resources / 同版转换器也可能读到不同资源
+
+[Pandoc 3.14](https://github.com/jgm/pandoc/releases/tag/3.14) was published on `2026-11-12T04:32:26Z`. The publisher describes searching the user data directory first, then the ordered absolute directories in `PANDOC_DATA_DIRS`, before defaults. Templates, defaults, filters, metadata and citation styles can therefore differ even when the converter binary version and Markdown input are held constant. The scope is the release-described lookup rule, not a verified behavior change in this repository. A useful future control is to keep input, binary and writer flags fixed while comparing the resolved resource bytes under a clean environment and an explicitly configured one.
+
+[Pandoc 3.14](https://github.com/jgm/pandoc/releases/tag/3.14) 发布于 `2026-11-12T04:32:26Z`；上游说明资源查找先看用户数据目录，再按顺序搜索 `PANDOC_DATA_DIRS` 中的绝对目录，最后才使用默认资源；因此即使输入 Markdown 与转换器版本一致，模板、默认配置、过滤器、元数据或引用样式也可能不同；这里记的是上游公布的规则，不是本仓已验证的行为；复验时可固定输入、二进制与 writer 参数，仅改变明确配置的资源路径，比较实际解析到的资源字节
+
+### Nov 15–18 — Preserve the difference between a relation and a write / 区分证据关系与实际写入
+
+The [Nov 15 A2 #247](https://github.com/lostlight530/auto-doc-engine/pull/247) tracked how the earlier Pandoc and uv objects relate to November documentation, while retaining their **October source identity** and separating conversion from receiver acceptance. Three days later [#254](https://github.com/lostlight530/auto-doc-engine/pull/254) changed the RO-Crate metadata writer and added output-write regression coverage. That is concrete local engineering evidence for the metadata emission path, not evidence that each packaged payload is complete or accepted. Repeated references to one publisher record are not independent attestations, and an improved writer does not retroactively change old crate contents.
+
+[11 月 15 日 A2 #247](https://github.com/lostlight530/auto-doc-engine/pull/247) 整理 Pandoc、uv 与十一月仓库材料的关系，保留它们的**十月来源身份**，并区分转换与接收方验收；三天后的 [#254](https://github.com/lostlight530/auto-doc-engine/pull/254) 实际修改 RO-Crate 元数据写入器并补了回归用例，这是元数据生成路径的工程变化，不等于包内每份载荷完整或被接收；重复引用同一发布记录不增加独立证据，改进写入器也不会改写旧包内容
+
+### Nov 24–30 — Make inability to execute visible / 让不能执行成为可见结果
+
+[uv 0.13.10](https://github.com/astral-sh/uv/releases/tag/0.13.10) was published on `2026-11-24T21:15:44Z`. Its notes describe explaining why `--locked` rejects a stale lock and reporting missing package entries. Those diagnostics help tell a rejected input from a started run, but do not establish an interpreter, a finished install, or identical outputs. Locally, [#292](https://github.com/lostlight530/auto-doc-engine/pull/292) made missing dependencies explicit in tool adapter results. For either path, preserve the request, the reason it could not proceed, and the set of actually produced artifacts rather than inferring success from the appearance of a package or a follow-up record.
+
+[uv 0.13.10](https://github.com/astral-sh/uv/releases/tag/0.13.10) 发布于 `2026-11-24T21:15:44Z`；该版本会解释 `--locked` 拒绝陈旧锁文件的原因，也会报告缺失的包条目；这类诊断可区分输入遭拒和运行已启动，却无法证明解释器身份、安装完成或输出一致；本仓 [#292](https://github.com/lostlight530/auto-doc-engine/pull/292) 则把工具适配器的依赖不可用写成显式结果；两条路径都适合分别保存请求、未能继续的原因、实际成品集合，不能用包或后续记录的存在反推运行成功
+
+### Nov 30 — Reconcile the ledger without closing the science / 对齐账本，不代替科研结算
+
+The [calendar reconciliation #286](https://github.com/lostlight530/auto-doc-engine/pull/286) observed 30 configured Weekly paths and screened 10 dated maintenance records at the author's morning cutoff; it did not establish runner completeness. The final original [A1 #287](https://github.com/lostlight530/auto-doc-engine/pull/287) (+117) precedes [A2 #288](https://github.com/lostlight530/auto-doc-engine/pull/288) (+113), whose retained [relation ledger](../annotations/2026-11-30_A2_MONTH_RELATION.md) has blob `775b5d2d2a689bf76b5f20605a40ff64f1b0044b`. Neither totals nor retention establish native research execution. The [periodic reconciliation #291](https://github.com/lostlight530/auto-doc-engine/pull/291) checked D7/D10/D14 file custody; D10 and D14 remain as-of, not day-final. November D30 and natural-month final are not established by these sources. The month-end history anchor records what main retained; it does not move any of those cutoffs.
+
+[日历对账 #286](https://github.com/lostlight530/auto-doc-engine/pull/286) 在原作者的晨间截止点核对 30 条配置中的周度路径并筛读 10 份带日期的维护记录，没有建立运行器的完整回执；原始 [A1 #287](https://github.com/lostlight530/auto-doc-engine/pull/287) 最终新增 117 行，之后的 [A2 #288](https://github.com/lostlight530/auto-doc-engine/pull/288) 新增 113 行，[保留的关系账本](../annotations/2026-11-30_A2_MONTH_RELATION.md) blob 为 `775b5d2d2a689bf76b5f20605a40ff64f1b0044b`；行数和文件保留都不能证明原生科研运行；[周期对账 #291](https://github.com/lostlight530/auto-doc-engine/pull/291) 核对了 D7、D10、D14 的归档，D10 与 D14 仍是截止时点记录而非全天最终版；这组来源不能建立十一月 D30 或自然月最终执行；月末主线锚点只说明当时保留了什么，不移动任何旧截止时间
+
+## What carries forward / 能带入下一月的结论
+
+The durable distinction is **request → realized environment → actual output → packaging → receiver verification**. Each arrow needs its own evidence. Requests can be partially fulfilled; a file hash identifies bytes, not their semantic fidelity; a metadata handoff is not independent reproduction. December engineering verification of mixed sync outcomes is forward work and is not credited to November. These two publisher records are November comparative observations, not additions to the original selected L1/L2 register. Native upstream replay, historical end-to-end partner acceptance, and independent scientific review remain `NOT_EXECUTED` in this reconstruction; unknown historical outcomes are not recoded as failure.
+
+可以带入下一月的是这条证据链：**请求 → 实际环境 → 真实产物 → 打包 → 接收方验证**，每一步都要单独取证；请求可能只完成一部分，哈希能标识字节而不能证明语义保真，元数据交接也不等于独立复现；十二月对同步混合结果所做的工程回归，不计入十一月；这两条上游发布是十一月的回顾性比较材料，不追加为原始 L1/L2 选源；本次未做上游原生回放、历史全链路接收验收或独立科研审查，也不把历史未知结果改判为失败
