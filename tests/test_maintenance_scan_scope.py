@@ -70,6 +70,28 @@ class TestMaintenanceScanScope(unittest.TestCase):
             self.assertIn("decorative-project-version", kinds)
 
 
+    def test_path_segment_is_not_a_standalone_profile_version(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root, config, prefix = self._setup(Path(tmp))
+            doc = root / "maintenance" / "profile-references.md"
+            doc.write_text(
+                f"[relative guide]({prefix}guide/v2/intro.md)\n"
+                f"[real release](https://github.com/lostlight530/{prefix}releases/tag/v2)\n"
+                f"`{prefix}guide/v3` and `{prefix}reference@12`\n",
+                encoding="utf-8",
+            )
+            report = build_report(
+                root=root, config_path=config, cadence="daily", as_of=date(2026, 12, 7)
+            )
+            self.assertEqual(
+                report["checks"]["decorative_project_versions"],
+                [{
+                    "path": "maintenance/profile-references.md",
+                    "matches": [prefix + "guide/v3", prefix + "reference@12"],
+                }],
+            )
+            self.assertEqual(report["finding_counts"]["error"], 1)
+
     def _enable_weekly_history_inventory(self, config_path: Path) -> None:
         config = json.loads(config_path.read_text(encoding="utf-8"))
         config["history_patterns"] = ["maintenance/*_DAY_CONSOLIDATION.md"]

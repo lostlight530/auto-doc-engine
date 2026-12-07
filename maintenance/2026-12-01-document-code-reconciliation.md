@@ -74,3 +74,13 @@ Six assertions passed, process exit0. These are authored lexical examples, not e
 Artifact lineage boundary: the assertion-basis contract distinguishes artifact identity, declared lineage, claim support and coverage. A structurally valid generated document may drop a claim-to-source link while the maintenance scanner still exits zero. Proposed negative control: pin source input, Pandoc/uv/converter version, actual output bytes, sidecar and claim mapping; deliberately remove a required source link and measure retained mapping rather than mere file existence or a matching artifact digest. Converter behavior, output fidelity and scientific validity were not executed by this supplement. Owning [assertion-basis contract](https://github.com/lostlight530/auto-doc-engine/blob/958e76d3f8800cdad10a5a7e7451c5ac8644d0fa/docs/02-examples-and-contracts/ASSERTION_BASIS_AND_COVERAGE.md) blob 9cac554ad4b4e39998cba4f7904d4f6d35cf57e0.
 
 Current disposition: original repair retained; no new confirmed code defect from this targeted control. Full scanner, Stage experiments, external toolchains and scientific verification NOT_EXECUTED in the cloud follow-up. No Manifest bump, new Stage, periodic acceptance or new A1/A2 credit. Preserve original failures, dates and original PR statistics.
+
+## Dec07 follow-up — path continuation is not a standalone counter
+
+This later maintenance review leaves the original Dec01 execution and Dec05 controls unchanged. The standalone prefix fix still reported a version-like directory as a profile token when a relative Markdown target began with the project name and continued to a child file. A valid release URL and two standalone counters were held constant in the same fixture.
+
+- Baseline at `7c355e3595787861bd1344014394643d85ba827c`: the ordinary relative target produced a spurious additional match.
+- Candidate: a version match immediately followed by a slash is recognized as an interior path segment rather than a terminal counter. Both standalone forms and the exclusion for genuine release URLs are retained.
+- In Python 3.12.16, baseline and candidate each ran the scanner's `build_report` finding path for daily, weekly and monthly with controlled file/configuration inputs. The false match disappeared in all three, both real violations remained listed, and the error count remained one for the fixture file. Filesystem enumeration and configuration hashing were stubbed for this read-only differential; this was not a repository-wide scan or scientific validation.
+
+The existing scanner test file now includes an end-to-end filesystem fixture for this exact regression. No calibration date, threshold, historical evidence, Actions or stage ownership changes.
