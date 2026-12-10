@@ -39,6 +39,26 @@ October asked how upstream changes could alter either a citation-bearing documen
 
 October's Pandoc 3.12.1 and uv 0.13.0 cases concerned citation parsing and interpreter selection. November adds resource resolution, observable lock rejection, cache invalidation, and output-format semantics. The useful comparison is not how many fixes shipped but where a successful-looking document can diverge from its inputs. Record the actual resource path and bytes, the environment that really ran, and the output-format features a recipient can inspect
 
+## Longitudinal continuity
+
+**2024 年至 2026 年 11 月 / 2024 to November 2026** · Added / 增补 `2026-12-10` Asia/Shanghai. This is a forward comparison against the [October 19 cross-year baseline](../longitudinal/LONGITUDINAL_SYNTHESIS_2024_TO_2026_YTD_2026-10-19.md), not a change to its cutoff or a Stage L close / 接续十月十九日跨年截面，不改变原档截止点，不结算 L 阶段
+
+**研究问题 / Question:** 换了源材料、工具配置或输出格式后，接收方凭什么确认文档仍承载同一份科研内容？ / What lets a recipient distinguish a new representation from a substantively changed research artifact?
+
+**2024 · 先标识科研对象 / Identify the research object.** [DataCite 4.5](https://schema.datacite.org/meta/kernel-4.5/)把资源类型、版本与关系带进可交换的元数据。本线在[2024 年综述](../longitudinal/LONGITUDINAL_SYNTHESIS_2024.md)里把来源、表示与转换分开：元数据可以指明新 PDF 与旧版本的关系，却不能证明旧引文在新 PDF 中仍指向同一对象
+
+[DataCite 4.5](https://schema.datacite.org/meta/kernel-4.5/) supplies separate metadata for resource identity, version and related objects. A version relationship makes the document discoverable; it does not verify that a citation survived conversion with its destination intact
+
+**2025 · 再定位证据出现在哪一步 / Place evidence at the right boundary.** [SLSA 1.2 Source Track](https://slsa.dev/spec/v1.2/source-requirements)将源码修订形成过程作为独立核验对象；[2025 年综述](../longitudinal/LONGITUDINAL_SYNTHESIS_2025.md)因此分开讨论源码管理、构建与分发。即使两个包都能追到同一修订版本，也可以用不同的解释器、依赖或模板构建
+
+[SLSA 1.2's Source Track](https://slsa.dev/spec/v1.2/source-requirements) evaluates how a particular revision was produced. It does not collapse source verification into build verification. Two outputs from the same revision can still differ if the resolved interpreter, dependencies or resources differ
+
+**2026 年 10→11 月 · 核验实际使用的环境与语义 / Verify the inputs that actually reached the output.** 十月的引文解析与解释器选择，到了十一月能拆成三个可检查的问题：Pandoc 实际读了哪份模板或引用样式、uv 是否在进入安装前拒绝了陈旧锁、Quarto 是否在条件变化后重算，以及各输出格式有无保留替代文本。包能解开只能说明交付了一组字节，不能替代上述核验
+
+October's citation and interpreter cases become concrete November comparisons: check the resolved Pandoc resource, whether uv actually entered installation, and whether Quarto recomputed affected cells and preserved alternative text in the chosen export. A falsifiable comparison changes one boundary at a time and inspects both execution records and output semantics. The publisher records support this design, not a claim of cross-format equivalence or a local reproduction
+
+跨期叙事追踪的是证据问题，不暗示这些外部项目彼此导致变化，也不代表全域普及 / This follows an evidence question across periods, not a causal chain between projects or a claim of field-wide adoption
+
 ## 本仓对照 / Repository comparison
 
 ### Nov 5 — Document the handoff, not just the producer / 先明确交接，而非只记录生产者
