@@ -131,4 +131,4 @@ The dated 2026-10-19 research and source-selection sections above remain histori
 
 ## Retrospective continuation / 后续回顾
 
-- [November 2026 reconstruction / 十一月历史重建](stage-l-2026-q4/MONTH_2026_11_RECONSTRUCTION.md) — `SOURCE_BOUNDED` retrospective prepared 2026-12-07; preserves the October selected-source register and does not close Stage L / 12 月 7 日回顾性重建，保留十月原始选源，不关闭 L 阶段
+- [November 2026 reconstruction / 十一月历史重建](stage-l-2026-q4/MONTH_2026_11_RECONSTRUCTION.md) — `SOURCE_BOUNDED` retrospective prepared 2026-12-07; preserves the October selected-source register and does not close Stage L / 12 月 7 日回顾性重建，保留十月原始选源，不关闭 L 阶段 · [2024–2026 continuity / 跨年承接](stage-l-2026-q4/MONTH_2026_11_RECONSTRUCTION.md#longitudinal-continuity)
