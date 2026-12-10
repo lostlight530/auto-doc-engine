@@ -85,6 +85,28 @@ Every instantiated stage records the specification/template version it used. Lat
 
 See [FIRST_BATCH_SPECIFICATION.md](FIRST_BATCH_SPECIFICATION.md) for the complete artifact relationships, completion rules, and authority boundaries.
 
+<a id="stage-research-history"></a>
+## A–L research history / A–L 阶段研究脉络
+
+Read this as a guide to the recorded research, not a list of repository releases or independent reproductions. A–K link to their archived syntheses; L links to the open brief. The 35 monthly reconstructions through November, source registers, reviews, and cross-year syntheses remain separately dated in the [longitudinal index](LONGITUDINAL_INDEX.md)
+
+这是研究脉络导读，不是本仓发布日志，也不代表独立复现实验。A–K 指向已归档的综合，L 指向开放阶段简报；截至 11 月的 35 份月度重建、选源、评审和跨年综合在[纵向索引](LONGITUDINAL_INDEX.md)保留各自日期
+
+| Stage / 阶段 | What it records / 记录重点 | Status / 状态 |
+| --- | --- | --- |
+| [A · 2024-Q1](stage-a-2024-q1/STAGE_SYNTHESIS.md) | Typed research objects, computational manuscripts and publication lineage / 科研对象、计算型手稿与出版谱系 | Archived synthesis / 已归档综合 |
+| [B · 2024-Q2](stage-b-2024-q2/STAGE_SYNTHESIS.md) | Workspace state, conversion graphs and structural fidelity / 工作区状态、转换图与结构保真 | Archived synthesis / 已归档综合 |
+| [C · 2024-Q3](stage-c-2024-q3/STAGE_SYNTHESIS.md) | Environment lock, converter identity and build attestations / 环境锁、转换器身份与构建证明 | Archived synthesis / 已归档综合 |
+| [D · 2024-Q4](stage-d-2024-q4/STAGE_SYNTHESIS.md) | Dependency declaration, synchronization, execution and release / 依赖声明、同步、执行与发布 | Archived synthesis / 已归档综合 |
+| [E · 2025-Q1](stage-e-2025-q1/STAGE_SYNTHESIS.md) | Derivative identity, pylock and installation provenance / 派生产物身份、pylock 与安装溯源 | Archived synthesis / 已归档综合 |
+| [F · 2025-Q2](stage-f-2025-q2/STAGE_SYNTHESIS.md) | PEP 770, Pandoc 3.7 and RO-Crate 1.2 evidence packaging / PEP 770、Pandoc 3.7 与 RO-Crate 1.2 证据封装 | Archived synthesis / 已归档综合 |
+| [G · 2025-Q3](stage-g-2025-q3/STAGE_SYNTHESIS.md) | CodeMeta 3.0, immutable releases and XML AST interchange / CodeMeta 3.0、不可变发布与 XML AST 交换 | Archived synthesis / 已归档综合 |
+| [H · 2025-Q4](stage-h-2025-q4/STAGE_SYNTHESIS.md) | CycloneDX 1.7, SLSA 1.2 and multi-input conversion / CycloneDX 1.7、SLSA 1.2 与多输入转换 | Archived synthesis / 已归档综合 |
+| [I · 2026-Q1](stage-i-2026-q1/STAGE_SYNTHESIS.md) | Pandoc 3.9 WASM and the Typst-template correction / Pandoc 3.9 WASM 与 Typst 模板回归修正 | Archived synthesis / 已归档综合 |
+| [J · 2026-Q2](stage-j-2026-q2/STAGE_SYNTHESIS.md) | CycloneDX serialization alignment and Pandoc writer defaults / CycloneDX 序列化对齐与 Pandoc 输出默认值 | Archived synthesis / 已归档综合 |
+| [K · 2026-Q3](stage-k-2026-q3/STAGE_SYNTHESIS.md) | Pandoc patch, math and XML changes; CycloneDX schema / Pandoc 补丁、数学与 XML 语义及 CycloneDX 模式 | Archived synthesis / 已归档综合 |
+| [L · 2026-Q4](stage-l-2026-q4/STAGE_BRIEF.md) | Pandoc and uv: recorded resolution versus executable environment / Pandoc 与 uv：记录的解析与实际可执行环境 | OPEN / 未到期 |
+
 ## Dated annual and cross-year synthesis route (added 2026-10-19)
 
 The research classification (Stage Parts) and time aggregation (monthly reconstructions → quarterly Stage → annual/cross-year synthesis) are separate dimensions. A Stage is one three-month research project, not a month report or a calendar-year owner.
