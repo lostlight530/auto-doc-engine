@@ -9,6 +9,8 @@
 - **Current maintenance relation through:** 2026-11-12 — [November 12 original A2](annotations/2026-11-12_A2_MONTH_RELATION.md) exact current-main blob `71094d5aa44ae76ad17b2810306407ab300021ad` / merged PR #236; November `OPEN`, Stage L `IN_PROGRESS`, selected October 19 source versions unchanged, no native Stage converter runtime executed by this pointer repair. Previous [November 11 original A2](annotations/2026-11-11_A2_MONTH_RELATION.md) blob `e33c2573c76b4754af4ee56d95bab41e974f62cb` remains historical. This is a forward navigation correction, not additions to original A2.
 - **Prior November 5 current-relation pointer preserved:** [November 5 A2](annotations/2026-11-05_A2_MONTH_RELATION.md); its earlier source-time scope and GitHub receipt remain immutable.
 
+- **Stage L research continuation, 2026-12-10 Asia/Shanghai:** [December bounded research](stage-l-2026-q4/L2_UV_0130.md#2026-12-10-bounded-follow-up) add an external environment reproducibility finding, with the [supplemental register](stage-l-2026-q4/SOURCE_OBJECT_REGISTER.md) and [review](stage-l-2026-q4/RESEARCH_REVIEW.md). This is an independent date axis from maintenance pointers and the frozen 2026-10-19 synthesis. December and the quarter remain OPEN
+
 ## 1. Purpose and boundary
 
 ```text

@@ -16,3 +16,14 @@ The selected objects share a **provenance boundary** but not a common experiment
 - Unsupported: release announcements => independent conformity; public documentation => successful local reproduction; same vendor sources => independent confirmation.
 - Missing: measured downstream adoption, release-by-release controlled output comparison, independent specialist review, `auto-doc-engine` runtime/contract audit.
 - Schema/format/SDK changes can be incompatible or source-specific; no forced equivalence judgment.
+
+## 2026-12-10 source-bounded continuation / 12 月 10 日现有证据
+
+Inherited variables, extended with producer representation condition versus receiver admission condition; descriptive charting, one source family, no benchmark or matched replay
+
+| Finding | Object / source | Extracted observation | Analytic consequence | Limit and negative control |
+|---|---|---|---|---|
+| F-L2-DEC-A | O11 / S11, S11a | Read path checks preview requirements before using frozen resolution | Dependency-choice identity is not sufficient evidence that the receiver can use that identity | Control: absent/disabled required preview vs enabled preview is a comparison design, not executed here |
+| F-L2-DEC-B | O12 / S12, S12a, S12b | Writer records requirements based on omitted metadata or remaining variant wheels, not just flags supplied | A lock may need to disclose a representation feature, not its producer's entire configuration | Counterexample: enabled preview with no relevant serialized consequence need not change the lock bytes; no independent runtime confirmation |
+
+Interpretation is restricted to the recorded release/source paths and does not reopen October findings or close Q4

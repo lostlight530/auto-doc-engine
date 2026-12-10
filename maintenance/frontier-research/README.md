@@ -132,3 +132,9 @@ The dated 2026-10-19 research and source-selection sections above remain histori
 ## Retrospective continuation / 后续回顾
 
 - [November 2026 reconstruction / 十一月历史重建](stage-l-2026-q4/MONTH_2026_11_RECONSTRUCTION.md) — `SOURCE_BOUNDED` retrospective prepared 2026-12-07; preserves the October selected-source register and does not close Stage L / 12 月 7 日回顾性重建，保留十月原始选源，不关闭 L 阶段 · [2024–2026 continuity / 跨年承接](stage-l-2026-q4/MONTH_2026_11_RECONSTRUCTION.md#longitudinal-continuity)
+
+## 2026-12-10 source-bounded continuation / 12 月 10 日现有证据
+
+ [December research, as of Dec 10 / 十二月研究截面](stage-l-2026-q4/L2_UV_0130.md#2026-12-10-bounded-follow-up) · [Stage L source register](stage-l-2026-q4/SOURCE_OBJECT_REGISTER.md) · [Evidence chart](stage-l-2026-q4/EVIDENCE_CHART.md) · [Review](stage-l-2026-q4/RESEARCH_REVIEW.md)
+
+This is a non-scheduled December research continuation under Stage L; the November retrospective, October `2026-10-19` selection and frozen cross-year synthesis retain their original windows. December and Q4 are open. No build, runtime verification or quarterly handoff is implied

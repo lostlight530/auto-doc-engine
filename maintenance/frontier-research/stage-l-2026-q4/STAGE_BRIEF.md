@@ -36,3 +36,7 @@ Extract date/version, source family, release-described change, inferred evidence
 
 ## Review and guardrails
 lineage != truth; hash identity != semantic equivalence; format support != fidelity; released specification != local conformance; packaging != independent reproduction. A same-producer methodological review is required before closed-stage conclusion; independent review and local execution are not implied.
+
+## 2026-12-10 source-bounded continuation / 12 月 10 日现有证据
+
+The October eligibility and protocol above are the historical 2026-10-19 slice, not a current exclusion of all later observations. Post-selection scope extension under the existing Q4 Stage: [bounded December supplement](L2_UV_0130.md#2026-12-10-bounded-follow-up) re-use RQ1–RQ3 to ask whether a locked dependency resolution is admissible to a receiving tool and what changes when the upstream lock representation carries a preview requirement. Eligible supplemental objects are exact official uv releases in December through the documented Dec 10 cut and their source-linked changes; exclude adjacent changes that do not inform that question and do not infer actual build behavior. [Register](SOURCE_OBJECT_REGISTER.md) and [chart](EVIDENCE_CHART.md) separate reading a lock from producing a lock with required metadata. `IN_PROGRESS / MONTH_OPEN / QUARTER_OPEN`; no amended October cutoff, close, or handoff
