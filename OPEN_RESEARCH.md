@@ -153,6 +153,10 @@ Preserve historical Stage/maintenance records. Correct current interpretation fo
 
 Use `OPEN_RESEARCH.md` for research-method/positioning changes and `RESEARCH_TEMPLATE.md` for new research records. State artifact identities, transformations actually executed, checks actually run, evidence actually observed, and unresolved boundaries.
 
+A reviewer may inspect input, converter revision, output identity or lineage without rerunning the transformation. Attribute only the checks actually performed; artifact identity or merge does not establish semantic fidelity or independent reproduction
+
+审阅者可只核对输入、转换器版本、输出身份或谱系，不等于重新运行转换。只归属实际完成的检查；产物身份一致或 PR 合并不证明语义保真或独立复现
+
 ## Permanent boundary
 
 ```text

@@ -24,6 +24,8 @@ Describe inputs, outputs, failure behavior, compatibility, artifact identity, li
 
 List exact commands, tests, scanners, exporters, schema checks, or external validators actually run and their observed results.
 
+For a research verification claim, identify the reviewed commit and evidence receipt, the verification role, and the exact scope. Separate inspecting the inputs, converter revision and artifact lineage from independently rerunning the transformation or checking fidelity. Record independent acceptance only if it was actually performed; merge is a separate decision.
+
 ## Known limits / verification not performed
 
 List relevant checks, optional tools, external validators, or environments not exercised. Do not present contract inspection or tool availability as an execution pass.

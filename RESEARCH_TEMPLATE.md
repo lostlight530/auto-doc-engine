@@ -209,6 +209,8 @@ Complete when this record produces a reusable artifact or reports a rerun; other
 - Comparison criterion and expected observable:
 - Produced artifact references and byte hashes, where applicable:
 - Observed comparison result and unresolved differences:
+- Verification scope and role / 核验范围与角色: producer readback, separate review or independent replay; name the exact revision and assessed input bytes, converter and output/lineage record / 输入字节、转换器、输出或谱系记录
+- Untested assumptions and independent acceptance status / 未测前提与独立验收状态: identify the public receipt when available; otherwise report `NOT_EXECUTED` or `UNKNOWN` as applicable
 
 Document artifacts: identify input data/template, produced document and the artifact-record or lineage sidecar when produced.
 
