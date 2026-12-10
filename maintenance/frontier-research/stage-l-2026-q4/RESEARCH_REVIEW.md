@@ -29,3 +29,9 @@
 `PARTIAL_REVIEW_ONLY — STAGE_L_NOT_CLOSED`.
 
 The October month remains OPEN; November/December are future; no Stage L synthesis, final handoff or FRONTIER_STAGE_COMPLETE is permitted.
+
+## 2026-12-10 source-bounded continuation / 12 月 10 日现有证据
+
+The dates and OPEN remarks above describe the October 19 review, not the current month count. This is `SAME_PRODUCER_REVIEW / PARTIAL_REVIEW_ONLY` of [December supplement](L2_UV_0130.md#2026-12-10-bounded-follow-up). Checked exact UTC/Shanghai publication mapping, distinct O/S identities, relationship to November, same-origin limits, and local routing. The scope addition was made after selection and did not amend the original historical cutoff
+
+The strongest counterexample to an all-flags rule is the publisher's variant-wheel description: enabling the feature alone need not change the lock when no such wheel remains. Rejected overreach: a published admission check does not establish receiver reproduction or document fidelity. `LOCAL_UPSTREAM_REPLAY_NOT_EXECUTED / NO_INDEPENDENT_REVIEW / QUARTER_OPEN`; no final synthesis or handoff
