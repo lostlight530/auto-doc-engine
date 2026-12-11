@@ -241,8 +241,8 @@ NO_CHANGE_REQUIRED is a maintenance disposition, not a manufactured repair PR or
 - NUMERIC_GATE: original final-head additions must independently reach >=100 before merge; corrections never backfill another PR's count
 - SEMANTIC_QUALITY: five repository-specific month relations above carry source/execution/custody differences; this register does not claim one discovery per line
 - DEPENDENCY: original A1 actual head, merge, additions and retained blob are named above, rather than a guessed number or local-only candidate
-- DELIVERY: this original A2 PR/head/merge will be recorded only after actual acceptance, not predicted inside the report
-- MAIN_RETENTION: exact body comparison on fresh main remains a separate post-merge condition
+- DELIVERY: Original A2 [#331](https://github.com/lostlight530/auto-doc-engine/pull/331) merged at 2026-12-11T01:44:41Z; final head `75f2e7bad37d646883b4a8bc1c41b2c27a11eb1a`, merge `2e18f95208c947c47bdbb95e9b2e65825d7e371c`, 249 original additions (numeric gate met; not a scientific acceptance result)
+- MAIN_RETENTION: Before this follow-up, main at [`2e18f95`](https://github.com/lostlight530/auto-doc-engine/commit/2e18f95208c947c47bdbb95e9b2e65825d7e371c) retained the original A2 body byte-for-byte (Git blob `94544cbe680906aeed36067055394c31fde38fd6`). This receipt changes only the handoff, not the period, findings or original submission
 - EXECUTION_VALIDATION: reuse retained same-day actual local results only for their named inputs; no unexecuted external SDK, production effect or scientific test is labelled PASS
 - W50/December remain OPEN; D7/D10 keep original cut and delivery. D14/D30 are not due and are not created early
 - No historical body, archive, dependency, lock, workflow, permission, frontend, database or other contributor PR is changed by this report
