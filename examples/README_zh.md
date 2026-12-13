@@ -1,6 +1,6 @@
 # auto-doc-engine 示例
 
-[English](README.md) · [根 README](../README_zh.md) · [Artifact Record](../ARTIFACT_RECORD.md) · [Artifact Lineage](../ARTIFACT_LINEAGE_CONTRACT.md) · [Assertion Basis & Coverage](../ASSERTION_BASIS_AND_COVERAGE.md) · [维护节奏](../MAINTENANCE_CADENCE.md) · [文档状态](../DOCUMENT_STATUS.md)
+[English](README.md) · [根 README](../README_zh.md) · [Artifact Record](../docs/02-examples-and-contracts/ARTIFACT_RECORD.md) · [Artifact Lineage](../docs/02-examples-and-contracts/ARTIFACT_LINEAGE_CONTRACT.md) · [Assertion Basis & Coverage](../docs/02-examples-and-contracts/ASSERTION_BASIS_AND_COVERAGE.md) · [维护节奏](../docs/03-maintenance-and-audit/MAINTENANCE_CADENCE.md) · [文档状态](../docs/03-maintenance-and-audit/DOCUMENT_STATUS.md)
 
 这里记录真实运行入口，不记录 GitHub workflow 指令，也不把本地输出当 scientific validation
 
