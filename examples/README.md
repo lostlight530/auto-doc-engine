@@ -1,6 +1,6 @@
 # auto-doc-engine Examples
 
-[简体中文](README_zh.md) · [Root README](../README.md) · [Artifact Record](../ARTIFACT_RECORD.md) · [Artifact Lineage](../ARTIFACT_LINEAGE_CONTRACT.md) · [Assertion Basis & Coverage](../ASSERTION_BASIS_AND_COVERAGE.md) · [Maintenance](../MAINTENANCE_CADENCE.md) · [Document Status](../DOCUMENT_STATUS.md)
+[简体中文](README_zh.md) · [Root README](../README.md) · [Artifact Record](../docs/02-examples-and-contracts/ARTIFACT_RECORD.md) · [Artifact Lineage](../docs/02-examples-and-contracts/ARTIFACT_LINEAGE_CONTRACT.md) · [Assertion Basis & Coverage](../docs/02-examples-and-contracts/ASSERTION_BASIS_AND_COVERAGE.md) · [Maintenance](../docs/03-maintenance-and-audit/MAINTENANCE_CADENCE.md) · [Document Status](../docs/03-maintenance-and-audit/DOCUMENT_STATUS.md)
 
 These are operational examples, not GitHub workflow instructions or scientific-validation claims
 
