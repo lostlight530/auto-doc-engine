@@ -17,6 +17,10 @@ A1 exact fresh-main body readback verified, blob 64fbe729dae06b492869605e7616e75
 - UNKNOWN external effects: no converter/backend/provider/benchmark reproduction established.
 - INHERITED temporal boundary: stage remains non-final; calendar reconciliation does not supply R3 reproduction.
 
+### 2026-12-14 scope correction
+
+No fresh uv/Pandoc/backend execution or production delivery acceptance is established. Source pointers and fallback-fixture ordering do not establish semantic equivalence or acceptance by a target. The earlier generic external-effects and R3 wording does not define this repository’s verification scope. This as-of reconciliation records no new independent scientific reproduction or Stage settlement.
+
 ## Period and completeness boundaries
 Weekly W50 closed on the calendar, but completion of its research task is not inferred.
 D14 is a separate due review with an explicit AS_OF window; this A2 supplies neither its identity nor full-day success.
