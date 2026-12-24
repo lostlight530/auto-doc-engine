@@ -108,3 +108,17 @@ INDEX only. Original bodies/paths unchanged; no A1/A2 additions or new audit cre
 - Tracked transient-artifact inspection: PASS_SCOPED; no confirmed disposable cache, build, temporary or debug path requiring removal under the inspected name/extension rules. No deletion or rename justified; this is not an inspection of ignored/untracked files on the user's machine.
 - Observed main check runs at the preceding post-merge review: none returned; NOT_OBSERVED, not CI PASS. The reviewed PR head local-tool-contract check passed. Native reruns and local full-suite reproduction not performed by this cloud review.
 - Final cloud delivery / archive-navigation / tracked-artifact disposition: PASS_SCOPED / NO_CHANGE_REQUIRED to underlying content. Original historical PARTIAL, FAILED, BLOCKED, UNKNOWN, NOT_DUE and numeric gates retain their recorded scope and clock. Whole-corpus semantic coverage and original A1/A2 acceptance are not promoted: the local delivery PR recorded IN_PROGRESS, and a complete final coverage receipt has not been established here. No new cadence, schema, scientific claim or historical task credit.
+
+
+## 2026-12-24 December periodic navigation — forward reconciliation
+
+At the [inspected main](https://github.com/lostlight530/auto-doc-engine/commit/fdef273cce86cbd067d517984bf5d25746a0136f), four existing periodic records are retained at their original owning paths; each current blob equals the blob at its original merged PR. This is a navigation update only, not a new periodic audit or native execution
+
+| Identity / cutoff | Existing record | Original merged PR | Retained Blob SHA |
+| --- | --- | --- | --- |
+| D7 · 2026-12-07 AS_OF | [2026-12-07_D7_PERIODIC_AS_OF.md](../maintenance/frontier-research/annotations/2026-12-07_D7_PERIODIC_AS_OF.md) | [#312](https://github.com/lostlight530/auto-doc-engine/pull/312) | `fd17e68fa353590fc08b2b830b737e03e2996073` |
+| D10 · 2026-12-10 AS_OF | [2026-12-10_D10_PERIODIC_AS_OF.md](../maintenance/frontier-research/annotations/2026-12-10_D10_PERIODIC_AS_OF.md) | [#327](https://github.com/lostlight530/auto-doc-engine/pull/327) | `4f075b37348321a276ee28e65a579007b05561a6` |
+| D14 · Dec 1–14; review Dec 15 | [2026-12-15_D14_DEC01-14_PATTERN_REVIEW.md](../maintenance/frontier-research/annotations/2026-12-15_D14_DEC01-14_PATTERN_REVIEW.md) | [#341](https://github.com/lostlight530/auto-doc-engine/pull/341) | `3cca134753c82d80871806706e31e6617fedb26e` |
+| D20 · 2026-12-20 supplemental AS_OF | [2026-12-20_D20_PERIODIC_AS_OF.md](../maintenance/frontier-research/annotations/2026-12-20_D20_PERIODIC_AS_OF.md) | [#355](https://github.com/lostlight530/auto-doc-engine/pull/355) | `10552f6377e6200d3df7435aa5e1220650d16a67` |
+
+D7 and D10 preserve their partial-day cutoffs; D14 was actually reviewed on Dec 15 retrospectively, not executed on Dec 14. D20 is supplemental, not a replacement for the canonical D7/D10/D14/D30 lanes. D30 and December monthly FINAL remain NOT_DUE at this check. The original evidence and task identities remain unchanged; no historical receipt was reconstructed
