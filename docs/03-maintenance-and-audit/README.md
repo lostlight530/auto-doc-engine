@@ -72,17 +72,25 @@ Periodic maintenance is an inspection opportunity, not a requirement to manufact
 
 Point-in-time records include:
 
+<details>
+<summary>Historical record links / 历史记录链接</summary>
+
 - root `maintenance/FIRST_COMPLETE_CADENCE_DEMONSTRATION_2026_08_31.md`
 - root `maintenance/POST_STAGE_REPAIR_2026_09_01.md`
 - root `maintenance/DAILY_WEEKLY_RECONCILIATION_2026_09_06.md`
 - root `maintenance/FRONTIER_REFRESH_2026_09_01_THROUGH_2026_09_06.md`
 - root `maintenance/DAILY_WEEKLY_MONTH_TO_DATE_RECONCILIATION_2026_09_13.md`
 
+</details>
+
 These remain time-scoped evidence. A later dated record may report a newer observation or correction, but it does not silently override implementation, machine contracts, or active scientific/specialized contracts.
 
 The August 2026 research stage remains closed historical evidence. September stays month-to-date until natural month close.
 
 ## Stage / historical evidence
+
+<details>
+<summary>Historical record links / 历史记录链接</summary>
 
 - [`history/STAGE_2026_08_MAINTENANCE.md`](history/STAGE_2026_08_MAINTENANCE.md)
 - [`history/FRONTIER_ALIGNMENT.md`](history/FRONTIER_ALIGNMENT.md)
@@ -91,6 +99,8 @@ The August 2026 research stage remains closed historical evidence. September sta
 - [`history/SIX_DAY_CONSOLIDATION.md`](history/SIX_DAY_CONSOLIDATION.md)
 - [`history/JULES_CORRECTION_RECORD.md`](history/JULES_CORRECTION_RECORD.md) — retained at its dated correction boundary, not current top-level authority
 - `history/superpowers/` — superseded/historical design and planning evidence
+
+</details>
 
 Historical records remain reviewable at their original time boundary. Physical relocation or later terminology does not rewrite their claims.
 
