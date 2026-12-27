@@ -60,9 +60,10 @@ def _reference(value: str) -> dict:
     return record
 
 
-def _load_json(path: str | Path) -> dict:
+def _load_json(path: str | Path) -> tuple[dict, str]:
     candidate = Path(path)
-    data = json.loads(candidate.read_text(encoding="utf-8"))
+    raw = candidate.read_bytes()
+    data = json.loads(raw.decode("utf-8"))
     if not isinstance(data, dict):
         raise ValueError("artifact record must be a JSON object")
     source_profile = data.get("profile")
@@ -70,7 +71,7 @@ def _load_json(path: str | Path) -> dict:
         raise ValueError(
             f"artifact lineage requires source profile {SOURCE_PROFILE!r}, got {source_profile!r}"
         )
-    return data
+    return data, "sha256:" + hashlib.sha256(raw).hexdigest()
 
 
 def _coverage(relations: list[dict]) -> dict:
@@ -102,7 +103,7 @@ def build_artifact_lineage(
     relations: Iterable[tuple[str, str]],
 ) -> dict:
     artifact_path = Path(artifact_record_path)
-    artifact = _load_json(artifact_path)
+    artifact, source_sha256 = _load_json(artifact_path)
     source_record_resolved = artifact_path.resolve()
     normalized: list[dict] = []
     seen: set[tuple[str, str]] = set()
@@ -142,7 +143,7 @@ def build_artifact_lineage(
         "generated_at": _now(),
         "artifact_record": {
             "path": str(artifact_path),
-            "file_sha256": _file_sha256(artifact_path),
+            "file_sha256": source_sha256,
             "artifact_id": artifact.get("artifact_id"),
             "source_profile": artifact.get("profile"),
             "basis": "runtime-observed-local-bytes",
