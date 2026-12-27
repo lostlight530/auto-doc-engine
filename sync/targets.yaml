@@ -7,7 +7,7 @@ targets:
 # pandoc_path is omitted or empty.
 custom:
   pandoc_path: pandoc
-  reference_doc: templates/pandoc/reference.docx
+  # Optional reference_doc may be set to an existing Word template.
 
 # Synchronization policy. These are runtime preferences, not GitHub policies.
 strategy:
