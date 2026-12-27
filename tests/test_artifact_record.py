@@ -24,6 +24,15 @@ class TestArtifactRecordOutput(unittest.TestCase):
         self.source = self.root / "research.md"
         self.source.write_text("# Original research\n", encoding="utf-8")
 
+    def test_configured_docx_reference_is_optional_and_resolvable(self):
+        from core.sync import SyncEngine
+
+        engine = SyncEngine(str(ROOT / "sync/targets.yaml"))
+        self.assertIn("docx", engine.config["targets"])
+        reference = engine.config.get("custom", {}).get("reference_doc")
+        if reference:
+            self.assertTrue((ROOT / reference).is_file(), reference)
+
     def test_sync_record_keeps_missing_requested_targets(self):
         from core.sync import SyncEngine
 
