@@ -6,6 +6,14 @@ Scope: repository-local recovery, independent audit, reconciliation, bounded rep
 
 This directory is the public cold-start handoff for a memoryless independent maintainer. It is a Class 03 maintenance/audit router, not a new semantic authority layer. Current repository implementation and subject-specific contracts remain authoritative for the behavior they own.
 
+## Read by role / 按职责阅读
+
+| Route / 路径 | Existing sections / 现有章节 |
+| --- | --- |
+| Start here / 从这里开始 | [Cold-start recovery](#cold-start-recovery) · [Repository map](#repository-map) |
+| Evidence and boundaries / 证据与边界 | [Execution-evidence discipline](#execution-evidence-discipline) · [Public boundary](#public-boundary) |
+| Review and delivery / 复核与交付 | [Maintenance outcomes](#maintenance-outcomes) · [Delivery contract](#delivery-contract) |
+
 ## Coordinated research-infrastructure context
 
 This repository participates in the coordinated set:
