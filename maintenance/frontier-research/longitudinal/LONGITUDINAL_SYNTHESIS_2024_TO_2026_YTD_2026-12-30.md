@@ -56,7 +56,7 @@ Across the historical studies, a source, an intent, a realized environment, an o
 
 ## 7. Emergence, maturation, decline and reversal
 
-| Theme | 2024 / 2025 trajectory | 2026 contribution | Unresolved and negative reading |
+| Theme | 2024 / 2025 selected topics | 2026 contribution | Unresolved and negative reading |
 |---|---|---|---|
 | Object lineage | source/representation and version/relation separation; typed metadata/immutable publication | converter patch, source metadata order and actual tag ancestry | relationship is caller/evidence-declared, not inherited validity |
 | Environment | dependency declaration, locks, source/build distinctions and installed/compositional evidence | interpreter defaults, lock diagnostics and admission, planned/applied, derived RECORD | lock can be rejected or installation unobserved |
@@ -120,7 +120,7 @@ Use existing annual, Stage I–K and [L review](../stage-l-2026-q4/RESEARCH_REVI
 
 ## 18. Longitudinal conclusion / 跨年度综合
 
-`CROSS_YEAR_YTD_ONLY / SOURCE_BOUNDED / 2026_YEAR_OPEN / READY_FOR_REVIEW`. The 2024 evidence-envelope model makes the objects of a research artifact distinguishable; 2025's selected standards and releases make more of their relations inspectable; the 2026 corpus makes concrete points of admission, actual reconstruction and recipient meaning salient. The progression is a method for identifying exactly what evidence must be present before a claim can pass. Some links stop before execution, some concern a derived rather than original record, and others are unresolved because source custody is incomplete. More inspectable relations permit more precise uncertainty; they do not guarantee more accurate research.
+`CROSS_YEAR_YTD_ONLY / SOURCE_BOUNDED / 2026_YEAR_OPEN / READY_FOR_REVIEW`. The 2024 evidence-envelope model makes the objects of a research artifact distinguishable; 2025's selected standards and releases make more of their relations inspectable; the 2026 corpus makes concrete points of admission, actual reconstruction and recipient meaning salient. These selected records support distinguishing the evidence required by each particular claim; no temporal improvement in evidence quality was measured. Some links stop before execution, some concern a derived rather than original record, and others are unresolved because source custody is incomplete. More inspectable relations permit more precise uncertainty; they do not guarantee more accurate research.
 
 2024 年的既有综合将来源对象、表示、构建环境、产物与发布分开，2025 年扩展到锁文件、组成证据、归属关系、源码形成及结构转换，2026 年迄今的证据进一步突出接收方准入、实际环境和资源、完整字节、派生记录以及最终交付语义；真正可比较的是逐层证据问题，而非不同工具版本数、性能或科研质量的连续增长；当前跨年草稿使用实际已记录的月度和阶段成果，2026 年仍未结算，未发生独立全链路复现或外部科学验收
 
