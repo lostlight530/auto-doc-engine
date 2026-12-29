@@ -313,3 +313,24 @@ Provenance != truth
 The same object mixes different assertion bases: local-file digests use bytes read from the filesystem; frontmatter author/source/AI assistance/human review fields are document declarations; URLs are retained without dereferencing. When a record reports no frontmatter diagnostic errors, that is a rule-set result, not a judgement that citations are genuine or that mathematical statements are true.
 
 **Negative case:** `reproducibility_level="R3"` with no executed independent run can produce a structurally valid record. Its honest interpretation is `R3_DECLARED / REPRODUCTION_NOT_ESTABLISHED`; do not infer real execution from the enum or source file presence. Preserve the original declaration rather than silently downgrading its historical field, while labelling the evidence dimension separately.
+
+## Byte capture coherence / 源文件读取的一致性边界
+
+The source record reads document text and extracts/validates metadata, then constructs `source_artifact` with a separate `_file_record` call. In [`core/artifact_record.py`](../../core/artifact_record.py), that helper reopens the file through `file_sha256` and obtains `size_bytes` via a separate filesystem stat. Observed identities do not guarantee an atomic snapshot spanning text, metadata, hash and size when a locator changes during generation
+
+| Read step | Observation basis | Distinct outcome if locator changes |
+| --- | --- | --- |
+| `source.read_text` | Text decoded from first read | Metadata and diagnostics describe first text |
+| `file_sha256` | Chunks from separate file opening | Digest can identify later contents |
+| `candidate.stat().st_size` | Filesystem metadata at stat time | Independently measured size, not count of hashed bytes |
+| `canonical_sha256(core_metadata)` | Selected normalized metadata | May remain unchanged despite different byte digest |
+
+This differs from the [artifact lineage input contract](./ARTIFACT_LINEAGE_CONTRACT.md): the latter captures the source-record sidecar bytes once for decoding, parsing and digest. Do not extend that sidecar property to the source-document record or its separately read derivatives
+
+**Controlled boundary check — 2026-12-30:** executed the pinned source in CPython 3.12.16 with real frontmatter parser and mocked filesystem reads. The stable case returned the original title and digest; the interposed-read fixture returned old title metadata, the new byte digest and size, with unchanged metadata hash. Six assertions passed. This deliberately supplies different reads; it is not evidence of an observed production race or runtime repair
+
+A consumer requiring a consistent packet should hold immutable source bytes, prevent mutation during generation or separately recheck the record against the retained byte sequence and extracted metadata. A second hash alone does not prove which bytes were parsed, and repeating the procedure after replacement cannot reconstruct the earlier record. The present format supplies separate observations and does not claim filesystem transaction isolation
+
+**中文｜技术解释**：文档先读取文本并提取元数据和诊断，随后重新打开源文件计算摘要，再独立取得文件大小；每一步正常返回，仍不能把多时点观测解释为同一份原子快照；受控内存替身先返回旧标题文本，再返回新内容，元数据哈希未变而摘要、大小对应新内容；该实验核验源码读取边界，不是生产事故证据；需要一致证据时应保存不可变字节，确认解码、元数据和摘要是否来自同一份输入
+
+当前实现与历史记录不变，不宣称新增锁、原子读取机制或独立科研复现
