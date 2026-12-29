@@ -93,22 +93,11 @@ add / modify / delete / unchanged
 
 它是 change detector，不是自动 patch、冲突解决、ownership negotiation、CRDT/OT merge 或语义等价证明
 
-### 同级对齐、节点身份与历史保留
+### 结构比较键与报告位置
 
-检测器将每个子树规范化渲染，计算 SHA-256 并取前 16 个十六进制字符作为紧凑比较键，随后使用 `difflib.SequenceMatcher(autojunk=False)` 对齐同级节点序列；匹配节点继续递归，插入或删除产生整棵子树记录，同类型替换先记录修改再继续递归，不同类型替换则拆分为删除和新增
+[`ASTNode.signature`](../../core/ast_engine.py) 对类型、内容、层级与属性计算摘要，不包含子节点；[`core/incremental.py`](../../core/incremental.py) 则将规范化渲染后的子树交给 `compute_hash`，取 SHA-256 前 16 个十六进制字符，使用 `SequenceMatcher(autojunk=False)` 对齐同级节点；相同键的节点继续递归，同类型替换记录修改并递归子节点，新增与删除分别产生子树记录
 
-| 标识 | 当前源码语义 |
-| --- | --- |
-| `ASTNode.signature` | 类型、内容、层级和属性的完整浅层摘要，不包括子节点 |
-| `compute_hash(node_to_text(child))` | 规范化渲染子树的紧凑摘要，用于同级对齐 |
-| `root/paragraph[1]` | 当前比较序列中的位置索引，并非全局文档或节点身份 |
-| `doc_id` | 不参与 `compute_diff`，而在 `record_generation` 中组织持久化生成摘要 |
-
-在文档开头插入一段文字时，原有段落可从索引 0 移至索引 1，仍被判为 unchanged；匹配和修改使用新位置，删除使用旧位置；这是局部报告坐标，不能自动赋予跨版本稳定节点身份、识别移动或解决不同生产者的冲突；修改含一个文本节点的段落会同时产生父节点和子节点修改记录，因此记录数量不同于人工修改次数；每份文档 ID 的生成历史仅保留最近 50 条摘要，并非完整审计历史或自动补丁
-
-**2026-12-30 受控核验**：在 CPython 3.12.16 使用固定的 `core/ast_engine.py` 与 `core/incremental.py` 源码、手工构造的类型化 AST 运行五项断言，验证不同文档 ID 的报告一致性、首段插入后的局部路径、紧凑摘要和父子节点修改数量；由于环境缺少 Mistune，本试验未调用解析器，不代表解析往返保真、真实同步、外部转换、历史写入或合并均已验证
-
-与[英文架构对应段落](./ARCHITECTURE.md)保持同一实现边界
+`compute_diff` 不使用 `doc_id`，输出路径从 `root` 开始；匹配及修改记录采用新索引，删除采用旧索引；这是局部报告位置而非跨版本稳定节点身份；`record_generation` 使用 `doc_id` 组织持久化摘要，每份文档保留最近 50 条；规则中的紧凑比较键不是完整文件摘要，亦不证明语义等价
 
 ## 文档图与 metadata
 
