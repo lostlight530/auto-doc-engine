@@ -119,6 +119,23 @@ Parse/render normalizes supported Markdown and does not promise byte-for-byte ro
 
 It is a change detector, not automatic patching, conflict resolution, ownership negotiation, CRDT/OT merge, or semantic-equivalence proof
 
+### Structural alignment, node identity and retained history
+
+The detector renders each child subtree in its normalized representation, computes SHA-256 and uses its first 16 hexadecimal characters as the compact comparison key. `difflib.SequenceMatcher(autojunk=False)` aligns the ordered sibling keys; equal siblings are traversed recursively, insert/delete emit subtree records, and replacements of the same node type emit modifications before recursively analyzing children. Different-type replacements are separate delete/add records
+
+| Identity | Meaning in current code |
+| --- | --- |
+| `ASTNode.signature` | Full local shallow hash of type/content/level/attributes; children are not part of this property |
+| `compute_hash(node_to_text(child))` | Compact normalized rendered subtree digest used for alignment |
+| `root/paragraph[1]` | Position within the particular compared sibling sequence, not global document/node identity |
+| `doc_id` | Ignored by `compute_diff`; groups persisted generation summaries in `record_generation` instead |
+
+An insertion can move an unchanged paragraph from index 0 to index 1. Equal-aligned and modified records use the new node position; deleted-subtree records retain their old positions. This preserves local reporting coordinates but cannot identify moves as globally stable objects or resolve producer conflicts. Nested records also affect action counts: changing a paragraph containing one text node emits both parent and child modifications. A generation summary retains the last 50 entries per document ID, not a complete audit history, and is not a patch stream
+
+**Controlled check, 2026-12-30:** five assertions ran against pinned `core/ast_engine.py` and `core/incremental.py` in CPython 3.12.16 with preconstructed AST nodes. Different doc IDs yielded identical reports; inserting a first paragraph shifted the unchanged paths; the normalized first paragraph matched the compact digest; changing the last paragraph emitted two modification records. Mistune was unavailable and its parser was deliberately not invoked; no parser fidelity, real synchronization, external conversion, file history write or merge was tested
+
+Compare with [Chinese counterpart](./ARCHITECTURE_zh.md): both retain the distinction between local structure comparison and byte identity
+
 ## Document graph and metadata
 
 `core/cross_ref.py` indexes local document/heading references and exposes dangling/near-miss/recurring diagnostics
