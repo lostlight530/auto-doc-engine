@@ -51,7 +51,7 @@ The original October 19 YTD and full I/J/K native syntheses were read at the pin
 
 **K → L — actual admissibility and evidence at the point of use.** October citeproc semantics and interpreter defaults identify possible changes independent of manuscript text. November combines resource lookup, rejection reasons, cache validity and retained alt text. December explicitly separates lock admission and conditional writer metadata, previews from applied synchronization, weak cache validation from strong byte-resume identity, archive inventory from installer-regenerated inventory, and resolved environment target from shared cache content. A recipient must know what actually entered the transformation, not only what the producer intended.
 
-This is an interpretive trajectory of the retained corpus, not an adoption trend or a causal transition among projects.
+These are comparisons of selected source topics; no longitudinal change in mechanism prevalence, adoption or effect was measured.
 
 ## 6. Persistent structures
 
@@ -117,9 +117,9 @@ Read the original I/J/K same-producer review dispositions and [Stage L retained 
 
 ## 18. Longitudinal conclusion / 年度迄今综合
 
-`2026_YEAR_OPEN / SOURCE_BOUNDED / READY_FOR_REVIEW`. The research trajectory shifts from naming the intended converter and versioned schema toward discriminating the evidence at each transformation step. Output generation may be prevented by receiver admission, altered by resolved resources or the actual environment, interrupted by changing transfer identity, or completed with a different representation without scientific equivalence. A later success cannot fill any earlier unknown. The evidence supports a stronger sequence of reproducibility questions; it does not establish that the entire pipeline was executed or improved throughout 2026.
+`2026_YEAR_OPEN / SOURCE_BOUNDED / READY_FOR_REVIEW`. The retained source topics distinguish converter versions, schema revisions and particular transformation conditions. Output generation may be prevented by receiver admission, altered by resolved resources or the actual environment, interrupted by changing transfer identity, or completed with a different representation without scientific equivalence. A later success cannot fill any earlier unknown. Together these records motivate distinct reproducibility questions; it does not establish that the entire pipeline was executed or improved throughout 2026.
 
-2026 年前三季度已形成有边界的原生研究综合，第四季度已有两项研究 Part、三个月度材料与后续源级证据，尚未完成自然季度和全年结算；年度迄今的实际价值是从识别转换器版本、配置和序列化规则，逐步分辨锁文件接收、有效运行环境、下载表示一致性、派生清单、实际文档输出与接收验收，不能因来源更丰富就提升科研可信评级；同一项目多个版本并非独立重复实验，剩余未知必须留待独立可复核的接收和输出实验处理
+2026 年前三季度已形成有边界的原生研究综合，第四季度已有两项研究 Part、三个月度材料与后续源级证据，尚未完成自然季度和全年结算；年度迄今的实际价值是从识别转换器版本、配置和序列化规则，分别辨认锁文件接收、有效运行环境、下载表示一致性、派生清单、实际文档输出与接收验收，不能因来源更丰富就提升科研可信评级；同一项目多个版本并非独立重复实验，剩余未知必须留待独立可复核的接收和输出实验处理
 
 ## 19. Future research agenda
 
