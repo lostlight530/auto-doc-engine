@@ -313,3 +313,11 @@ Provenance != truth
 The same object mixes different assertion bases: local-file digests use bytes read from the filesystem; frontmatter author/source/AI assistance/human review fields are document declarations; URLs are retained without dereferencing. When a record reports no frontmatter diagnostic errors, that is a rule-set result, not a judgement that citations are genuine or that mathematical statements are true.
 
 **Negative case:** `reproducibility_level="R3"` with no executed independent run can produce a structurally valid record. Its honest interpretation is `R3_DECLARED / REPRODUCTION_NOT_ESTABLISHED`; do not infer real execution from the enum or source file presence. Preserve the original declaration rather than silently downgrading its historical field, while labelling the evidence dimension separately.
+
+## Source-read and digest boundary / 源文档读取边界
+
+In [`build_artifact_record`](../../core/artifact_record.py), `source.read_text(encoding="utf-8")` supplies the text for metadata extraction and `_validation_summary(source, text)`. The later `source_artifact` call uses `_file_record`: `file_sha256` opens the path separately and `candidate.stat().st_size` obtains filesystem metadata. There is no single captured byte buffer used by those three operations. `canonical_sha256(core_metadata)` instead hashes a selected metadata mapping, not the source artifact bytes
+
+By contrast, the source-record `_load_json` in [`core/artifact_lineage.py`](../../core/artifact_lineage.py) captures `raw = candidate.read_bytes()` once, decodes that same buffer and hashes it. This is a specific property of the lineage source-record JSON loader, not a guarantee for every referenced local file or the source-document record. The artifact-record builder does not establish an atomic snapshot across its separate filesystem operations
+
+源文档元数据和诊断依据同次文本读取，后续文件摘要和文件大小由不同调用获得；元数据规范化摘要不是源文件字节摘要；谱系源 JSON 的加载器使用同一个字节缓冲区进行解析和计算摘要，但这一机制不覆盖其他文件引用，不应将其推广为整个产物记录的原子快照；以上是当前源码调用关系，不是生产异常或并发实验记录
