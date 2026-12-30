@@ -106,6 +106,11 @@ Local target files may be hashed with SHA-256. URI/opaque references are retaine
 
 The lineage output path must not resolve to an existing local target included in the relation list. The implementation rejects such an output before writing so the target bytes and the identity already observed for that target are preserved. This is path-collision protection, not verification of semantic equivalence or scientific validity.
 
+`write_artifact_lineage` also checks the output against the resolved source artifact-record path before creating its same-directory temporary file and replacing the destination. For a resolved local target, `_reference` hashes the opened file and reads size separately through `stat`, unlike the captured source JSON byte sequence; this does not guarantee a coherent snapshot if a target changes concurrently. The existing `test_lineage_cli_never_overwrites_resolved_local_target` and `test_artifact_lineage_binds_parsed_bytes_during_source_replacement` distinguish the writer collision check from the single-capture source identity
+
+写入端独立保护源 sidecar 与已解析的关系目标，目标摘要读取和大小读取不是同一次字节捕获；既有测试分别覆盖输出与目标相撞、解析后源文件被替换的身份边界
+
+
 ```text
 local-file resolution != source credibility
 hash match != semantic equivalence
