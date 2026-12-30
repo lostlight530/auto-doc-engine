@@ -16,14 +16,14 @@ Lazy-import failures return `status=error`, `result=null`, and `error.code=DEPEN
 
 | Source heading / 英文拥有者章节 | 中文阅读归属 / Chinese meaning |
 | --- | --- |
-| Where this sits | 当前工程合同及其具体边界 |
-| Registered tools | 当前工程合同及其具体边界 |
-| CLI: immediate practical use | 当前工程合同及其具体边界 |
-| Programmatic Agent binding (no vendor SDK needed) | 当前工程合同及其具体边界 |
-| Agent plan harness: human collaboration and bounded execution | 当前工程合同及其具体边界 |
-| Stable result contract | 当前工程合同及其具体边界 |
-| UI style and accessibility scope | 当前工程合同及其具体边界 |
-| Test and operational verification | 当前工程合同及其具体边界 |
+| Where this sits | 本地调用入口、显式分派与责任边界 |
+| Registered tools | document_inspect 与 artifact_lineage 两项注册工具 |
+| CLI: immediate practical use | 目录、参数文件、JSON 与本地报告调用 |
+| Programmatic Agent binding (no vendor SDK needed) | tool_definitions、execute_tool_call 接口 |
+| Agent plan harness: human collaboration and bounded execution | 1–16 步计划的预检、批准与失败保留 |
+| Stable result contract | status、diagnostic_exit_code、退出码和报告路径 |
+| UI style and accessibility scope | 目录与工具调用的不同标签，静态 HTML 与文本 |
+| Test and operational verification | 本地回归与独立验收的区别 |
 
 **保留 / Preservation:** 原始英文合同字段、sample payload、历史 Stage 和运行未知状态不被本翻译改变 / Source technical semantics and dated evidence are preserved
 
@@ -79,6 +79,8 @@ python3 tool_cli.py invoke document_inspect --args '{"docs_dir":"docs","with_rea
 ```
 
 Open the resulting HTML file locally. It is a static report; it does not fetch content, execute JavaScript, host a server or provide live agent control.
+
+The CLI resolves the requested `--output` against the explicit request/plan and recognized input-file arguments, and also refuses a Markdown output within a `document_inspect` input directory. Otherwise it writes a temporary sibling and replaces the report path atomically; an existing unrelated destination may be replaced. Use an authorized scratch/report location, not governed inputs or historical records. The guards are not a filesystem sandbox or a guarantee against concurrent filesystem changes.
 
 ## Programmatic Agent binding (no vendor SDK needed)
 
@@ -141,7 +143,7 @@ The Agent plan is a narrow caller-to-tool **Harness**, not a replacement for `ep
 }
 ```
 
-The execution status reports whether **tool invocation succeeded**, not whether domain findings passed. For CLI automation, exit 0 means invocation and domain checks passed; exit 1 means an invocation or domain check failed; exit 2 means writing the requested output report failed. Error responses include `error.code` such as `UNKNOWN_TOOL`, `INVALID_ARGUMENT` or `EXECUTION_FAILED`. Failures are valid evidence and must not be rewritten into successes.
+The execution status reports whether **tool invocation succeeded**, not whether domain findings passed. For CLI automation, exit 0 means the requested operation returned `status: ok` without a domain-failure predicate. For `list` or `describe`, this is catalog or description success, not tool execution. Exit 1 includes invocation errors, domain failures, and an unapproved plan (`status: approval_required`, `APPROVAL_REQUIRED`), which invokes no tools. Exit 2 means the requested output could not be written, including an input-path collision. Error responses include `error.code` such as `UNKNOWN_TOOL`, `INVALID_ARGUMENT` or `EXECUTION_FAILED`. Failures are valid evidence and must not be rewritten into successes.
 
 The doctor scanner reads local Markdown files and may return diagnostic findings; `status: ok` means the adapter executed, whereas `diagnostic_exit_code: 1` is still a failing diagnostic result. File-system symlink limitations and TOCTOU are owned by the cross-reference implementation.
 
@@ -151,8 +153,8 @@ The console shares a single visual language across all three repositories:
 
 | Surface | Design | Reliability boundary |
 |---|---|---|
-| `--format json` | stable key structure, machine-readable, no decorative output | truth comes only from `status` and domain findings |
-| `--format text` | compact cyan console frame, explicit EXECUTED / CHECK FAILED headings | ANSI only for interactive TTY, removable with `--no-color` or `NO_COLOR` |
+| `--format json` | stable key structure, machine-readable, no decorative output | interpret the operation status and domain findings separately; neither certifies scientific truth |
+| `--format text` | compact cyan console frame; CATALOG LISTED, TOOL DESCRIBED, NEEDS APPROVAL, EXECUTED, PLAN EXECUTED or CHECK FAILED | ANSI only for interactive TTY, removable with `--no-color` or `NO_COLOR` |
 | `--format html` | navy/teal editorial style, responsive cards, system typography, auto light/dark mode, readable monospace blocks | local static HTML with escaped user data and **no scripts** |
 
 Color is never the only status indicator. A result can be `EXECUTED` while its research/diagnostic meaning stays bounded; a human should still review the original evidence and source.
