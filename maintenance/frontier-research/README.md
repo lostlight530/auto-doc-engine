@@ -164,3 +164,7 @@ This is a non-scheduled December research continuation under Stage L; the Novemb
 ## December 27 MTD navigation / 十二月迄今研究导航
 
 [December 2026 month-to-date research](stage-l-2026-q4/MONTH_2026_12_RECONSTRUCTION.md) · [source register](stage-l-2026-q4/SOURCE_OBJECT_REGISTER.md#december-27-successor-source-register) · [evidence chart](stage-l-2026-q4/EVIDENCE_CHART.md#december-27-comparison) · [review](stage-l-2026-q4/RESEARCH_REVIEW.md#december-27-documentary-self-review). 6 stable successor versions, actual date and cutoff retained separately; Stage L and December remain OPEN. The existing November retrospective and October cross-year synthesis retain their exact historical evidence scopes.
+
+## December 30 as-of annual research route / 年内迄今研究
+
+[2026 YTD continuation](longitudinal/LONGITUDINAL_SYNTHESIS_2026_YTD_2026-12-30.md) · [2024–2026 YTD continuation](longitudinal/LONGITUDINAL_SYNTHESIS_2024_TO_2026_YTD_2026-12-30.md). Both retain the December 27 selected-source cutoff and earlier October YTD as separate dated objects; year and Stage L remain OPEN. These are not new runtime or final research acceptance.
