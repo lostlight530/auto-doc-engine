@@ -119,6 +119,12 @@ Parse/render normalizes supported Markdown and does not promise byte-for-byte ro
 
 It is a change detector, not automatic patching, conflict resolution, ownership negotiation, CRDT/OT merge, or semantic-equivalence proof
 
+### Structural comparison keys and report coordinates
+
+[`ASTNode.signature`](../../core/ast_engine.py) hashes type, content, level and attributes, excluding children. [`core/incremental.py`](../../core/incremental.py) instead passes normalized rendered subtrees to `compute_hash`, taking the first 16 hexadecimal characters of SHA-256 for sibling alignment with `SequenceMatcher(autojunk=False)`. Equal-key pairs are recursively traversed; same-type replacements emit modifications plus recursive child records, while insertions and deletions emit subtree records
+
+`compute_diff` discards its `doc_id` argument and uses paths rooted at `root`. Equal and modified records use the new sibling position; deletes use the old position. These paths are local report coordinates, not a stable cross-revision node identity. `record_generation` uses `doc_id` for persisted summary grouping and retains at most 50 summaries per document. The comparison key is neither the full file digest nor a semantic-equivalence proof
+
 ## Document graph and metadata
 
 `core/cross_ref.py` indexes local document/heading references and exposes dangling/near-miss/recurring diagnostics

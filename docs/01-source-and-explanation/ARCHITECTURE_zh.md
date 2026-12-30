@@ -93,6 +93,12 @@ add / modify / delete / unchanged
 
 它是 change detector，不是自动 patch、冲突解决、ownership negotiation、CRDT/OT merge 或语义等价证明
 
+### 结构比较键与报告位置
+
+[`ASTNode.signature`](../../core/ast_engine.py) 对类型、内容、层级与属性计算摘要，不包含子节点；[`core/incremental.py`](../../core/incremental.py) 则将规范化渲染后的子树交给 `compute_hash`，取 SHA-256 前 16 个十六进制字符，使用 `SequenceMatcher(autojunk=False)` 对齐同级节点；相同键的节点继续递归，同类型替换记录修改并递归子节点，新增与删除分别产生子树记录
+
+`compute_diff` 不使用 `doc_id`，输出路径从 `root` 开始；匹配及修改记录采用新索引，删除采用旧索引；这是局部报告位置而非跨版本稳定节点身份；`record_generation` 使用 `doc_id` 组织持久化摘要，每份文档保留最近 50 条；规则中的紧凑比较键不是完整文件摘要，亦不证明语义等价
+
 ## 文档图与 metadata
 
 `core/cross_ref.py` 负责本地文档/标题引用与 dangling/near-miss/recurring diagnostics
