@@ -100,6 +100,34 @@ class CrossRepositoryContract(unittest.TestCase):
                 self.assertFalse(parsed.scheme or parsed.netloc or parsed.query or parsed.fragment)
                 self.assertTrue((root / unquote(parsed.path)).is_file())
 
+    def test_ro_crate_partial_metadata_does_not_assert_full_spec_conformance(self):
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            (root / "report.md").write_text("Report", encoding="utf-8")
+            partial = build_ro_crate(root, ["report.md"], name="Handoff", description="Draft")
+            descriptor = next(item for item in partial["@graph"] if item["@id"] == "ro-crate-metadata.json")
+            dataset = next(item for item in partial["@graph"] if item["@id"] == "./")
+            self.assertEqual(partial["@context"], "https://w3id.org/ro/crate/1.3/context")
+            self.assertNotIn("conformsTo", descriptor)
+            self.assertNotIn("datePublished", dataset)
+            self.assertNotIn("license", dataset)
+
+            result = build_ro_crate(root, ["report.md"], name="Handoff", description="Published dataset",
+                                    license_value="MIT", date_published="2026-12-27")
+            descriptor = next(item for item in result["@graph"] if item["@id"] == "ro-crate-metadata.json")
+            dataset = next(item for item in result["@graph"] if item["@id"] == "./")
+            self.assertEqual(descriptor["conformsTo"], {"@id": "https://w3id.org/ro/crate/1.3"})
+            self.assertEqual(dataset["datePublished"], "2026-12-27")
+            self.assertEqual(dataset["license"], "MIT")
+
+            for missing in ({"license_value": "MIT"}, {"date_published": "2026-12-27"}):
+                with self.subTest(missing=missing):
+                    item = build_ro_crate(root, ["report.md"], name="Handoff", description="Draft", **missing)
+                    self.assertNotIn("conformsTo", item["@graph"][0])
+            with self.assertRaises(ValueError):
+                build_ro_crate(root, ["report.md"], name="Handoff", description="Draft",
+                               license_value="MIT", date_published="2026-02-30")
+
     def test_ro_crate_shared_identity_entities_are_emitted_once(self):
         with tempfile.TemporaryDirectory() as td:
             root = Path(td)
