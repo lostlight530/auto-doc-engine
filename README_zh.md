@@ -11,7 +11,7 @@
 
 - **专业说明**：[架构](docs/01-source-and-explanation/ARCHITECTURE_zh.md) · [文档目录](docs/README.md) · [示例](examples/README_zh.md)
 - **科研与能力契约**：[科研契约](docs/02-examples-and-contracts/RESEARCH_CONTRACT.md) · [Artifact Record](docs/02-examples-and-contracts/ARTIFACT_RECORD.md) · [Artifact Lineage](docs/02-examples-and-contracts/ARTIFACT_LINEAGE_CONTRACT.md) · [Assertion Basis & Coverage](docs/02-examples-and-contracts/ASSERTION_BASIS_AND_COVERAGE.md) · [过程披露](docs/02-examples-and-contracts/PROCESS_DISCLOSURE.md) · [开放科研](OPEN_RESEARCH.md) · [科研模板](RESEARCH_TEMPLATE.md)
-- **维护与历史**：[维护节奏](docs/03-maintenance-and-audit/MAINTENANCE_CADENCE.md) · [文档状态](docs/03-maintenance-and-audit/DOCUMENT_STATUS.md) · [科研与维护历史索引](historical-audits/RESEARCH_MAINTENANCE_HISTORY_INDEX.md) · [8 月阶段收官](docs/03-maintenance-and-audit/history/STAGE_2026_08_MAINTENANCE.md)
+- **维护与历史**：[维护节奏](docs/03-maintenance-and-audit/MAINTENANCE_CADENCE.md) · [文档状态](docs/03-maintenance-and-audit/DOCUMENT_STATUS.md) · [前沿科研](maintenance/frontier-research/README.md#stage-research-history) · [科研与维护历史索引](historical-audits/RESEARCH_MAINTENANCE_HISTORY_INDEX.md) · [8 月阶段收官](docs/03-maintenance-and-audit/history/STAGE_2026_08_MAINTENANCE.md)
 
 ## 当前定位
 
