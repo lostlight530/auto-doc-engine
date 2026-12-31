@@ -101,12 +101,14 @@ This continuation extends navigation, not the February–November historical win
 
 ## 8. December 31 documentary navigation — AS_OF / 12月31日文档索引
 
-At inspected main [`6877b6a64863`](https://github.com/lostlight530/auto-doc-engine/commit/6877b6a64863cbfe755f2d78249fb0daa6883877), the December source register retains 31 A1 and 31 A2 date/lane paths, including today's partial-day sequence. The previous section retains its Dec30 observation identity; the D30 audit and December 27 selected-source cutoff are unchanged / 本次固定主干有31个A1及31个A2日期对象，保留12月30日观察身份，D30及12月27日选源截止不变
+At inspected main [`6877b6a64863`](https://github.com/lostlight530/auto-doc-engine/commit/6877b6a64863cbfe755f2d78249fb0daa6883877), the December source register retains 31 A1 and 31 A2 date/lane paths, including the December 31 partial-day sequence. The previous section retains its Dec30 observation identity; the D30 audit and December 27 selected-source cutoff are unchanged / 本次固定主干有31个A1及31个A2日期对象，保留12月30日观察身份，D30及12月27日选源截止不变
 
-| Actual owner / 实际记录 | Accepted PR | Current blob |
-| --- | --- | --- |
-| [Dec31 A1 — Dec1–30 source register](../maintenance/frontier-research/annotations/2026-12-31_A1_SOURCE_CONTENT_REVIEW.md) | [#397](https://github.com/lostlight530/auto-doc-engine/pull/397) · 115 rows | `93c0efde4259a219c05218cce05137bc3ca3c174` |
-| [Dec31 A2 — Dec1–31 as-of relationship register](../maintenance/frontier-research/annotations/2026-12-31_A2_MONTH_RELATIONS.md) | [#398](https://github.com/lostlight530/auto-doc-engine/pull/398) · 116 relationships | `f4f359f87a6360d41ffb71a26a5d581d3ab4f876` |
+| Actual owner / 实际记录 | Merged PR and recorded UTC time | Source rows / relationships | Blob at inspected main |
+| --- | --- | --- | --- |
+| [Dec31 A1 — Dec1–30 source register](../maintenance/frontier-research/annotations/2026-12-31_A1_SOURCE_CONTENT_REVIEW.md) | [#397](https://github.com/lostlight530/auto-doc-engine/pull/397) · `2026-12-30T16:25:52Z` | 115 rows | `93c0efde4259a219c05218cce05137bc3ca3c174` |
+| [Dec31 A2 — Dec1–31 as-of relationship register](../maintenance/frontier-research/annotations/2026-12-31_A2_MONTH_RELATIONS.md) | [#398](https://github.com/lostlight530/auto-doc-engine/pull/398) · `2026-12-30T16:27:23Z` | 116 relationships | `f4f359f87a6360d41ffb71a26a5d581d3ab4f876` |
+
+The source review cutoff is `2026-12-30T16:22:48Z`, and the A2 relation cutoff is `2026-12-30T16:26:20Z`; both are December 31 in Asia/Shanghai. These differ from the PR merge timestamps above; the latter attest repository delivery, not new source collection or scientific acceptance / A1与A2各自保留实际截止，合并时间只证明仓库交付，不代替新采集和科研验收
 
 [2026 YTD continuation](../maintenance/frontier-research/longitudinal/LONGITUDINAL_SYNTHESIS_2026_YTD_2026-12-30.md) and [2024–2026 YTD continuation](../maintenance/frontier-research/longitudinal/LONGITUDINAL_SYNTHESIS_2024_TO_2026_YTD_2026-12-30.md) are documentary interpretations with retained Dec27 selected-source cutoff: not a Dec31 external-source survey. December, W53, Stage L and 2026 remain OPEN at this early-day cutoff; no new periodic execution, scientific acceptance or annual closure is recorded here / 年度及跨年材料保留选源截至27日，31日部分日文档不替代新外部观测或自然年结束
 
