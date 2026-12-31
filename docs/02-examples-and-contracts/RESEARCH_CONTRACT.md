@@ -21,19 +21,19 @@
 
 | Source heading / 英文拥有者章节 | 中文阅读归属 / Chinese meaning |
 | --- | --- |
-| 1. Canonical flow | 当前工程合同及其具体边界 |
-| 2. Stable project identifiers | 当前工程合同及其具体边界 |
-| 3. Document-authority contract | 当前工程合同及其具体边界 |
-| 4. Evidence surfaces | 当前工程合同及其具体边界 |
-| 5. Assertion-basis contract | 当前工程合同及其具体边界 |
-| 6. Audit-coverage contract | 当前工程合同及其具体边界 |
-| 7. Artifact-lineage contract | 当前工程合同及其具体边界 |
-| 8. Identity semantics | 当前工程合同及其具体边界 |
-| 9. Structural change | 当前工程合同及其具体边界 |
-| 10. Diagnostics | 当前工程合同及其具体边界 |
-| 11. Process disclosure | 当前工程合同及其具体边界 |
-| 12. Artifact-record boundary | 当前工程合同及其具体边界 |
-| 13. Artifact-lineage boundary | 当前工程合同及其具体边界 |
+| 1. Canonical flow | 1. 规范处理流程 |
+| 2. Stable project identifiers | 2. 稳定项目标识 |
+| 3. Document-authority contract | 3. 文档权威契约 |
+| 4. Evidence surfaces | 4. 证据载体 |
+| 5. Assertion-basis contract | 5. 断言依据契约 |
+| 6. Audit-coverage contract | 6. 审计覆盖度契约 |
+| 7. Artifact-lineage contract | 7. 产物血缘契约 |
+| 8. Identity semantics | 8. 身份语义 |
+| 9. Structural change | 9. 结构变化 |
+| 10. Diagnostics | 10. 诊断 |
+| 11. Process disclosure | 11. 过程披露 |
+| 12. Artifact-record boundary | 12. 产物记录边界 |
+| 13. Artifact-lineage boundary | 13. 产物血缘边界 |
 
 **保留 / Preservation:** 原始英文合同字段、sample payload、历史 Stage 和运行未知状态不被本翻译改变 / Source technical semantics and dated evidence are preserved
 

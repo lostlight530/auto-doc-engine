@@ -22,16 +22,16 @@
 | Source heading / 英文拥有者章节 | 中文阅读归属 / Chinese meaning |
 | --- | --- |
 | Purpose | 目标 |
-| Assertion basis | 当前工程合同及其具体边界 |
-| AI-use disclosure boundary | 当前工程合同及其具体边界 |
-| Dimensional artifact coverage | 当前工程合同及其具体边界 |
+| Assertion basis | 断言依据 |
+| AI-use disclosure boundary | AI 使用披露边界 |
+| Dimensional artifact coverage | 分维度产物覆盖度 |
 | No aggregate quality score | 不得合成总体质量分 |
-| Relation to artifact lineage | 当前工程合同及其具体边界 |
-| Relation to maintenance coverage | 当前工程合同及其具体边界 |
-| Relation to current research-agent work | 当前工程合同及其具体边界 |
-| Document / stage status | 当前工程合同及其具体边界 |
-| Hard boundaries | 当前工程合同及其具体边界 |
-| Dimensional counterexample: coverage can grow without correctness | 当前工程合同及其具体边界 |
+| Relation to artifact lineage | 与产物血缘的关系 |
+| Relation to maintenance coverage | 与维护覆盖度的关系 |
+| Relation to current research-agent work | 与当前研究 Agent 工作的关系 |
+| Document / stage status | 文档与阶段状态 |
+| Hard boundaries | 不可越过的语义边界 |
+| Dimensional counterexample: coverage can grow without correctness | 维度反例：覆盖度增长不代表正确性 |
 
 **保留 / Preservation:** 原始英文合同字段、sample payload、历史 Stage 和运行未知状态不被本翻译改变 / Source technical semantics and dated evidence are preserved
 

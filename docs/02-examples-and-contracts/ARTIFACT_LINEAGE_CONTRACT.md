@@ -22,18 +22,18 @@
 | Source heading / 英文拥有者章节 | 中文阅读归属 / Chinese meaning |
 | --- | --- |
 | Purpose | 目标 |
-| Stable profile | 当前工程合同及其具体边界 |
+| Stable profile | 稳定 Profile 标识 |
 | Allowed relations | 允许的关系类型 |
-| Input-type boundary | 当前工程合同及其具体边界 |
-| Self-reference boundary | 当前工程合同及其具体边界 |
-| Reference handling | 当前工程合同及其具体边界 |
-| Assertion basis | 当前工程合同及其具体边界 |
-| Coverage | 当前工程合同及其具体边界 |
-| Non-inheritance rule | 当前工程合同及其具体边界 |
-| CLI | 当前工程合同及其具体边界 |
-| Cross-repository role | 当前工程合同及其具体边界 |
-| Research calibration | 当前工程合同及其具体边界 |
-| Document / stage status | 当前工程合同及其具体边界 |
+| Input-type boundary | 输入类型边界 |
+| Self-reference boundary | 自引用处理边界 |
+| Reference handling | 引用识别与处理 |
+| Assertion basis | 断言依据 |
+| Coverage | 覆盖度 |
+| Non-inheritance rule | 关系不自动继承有效性 |
+| CLI | 命令行调用 |
+| Cross-repository role | 跨仓角色 |
+| Research calibration | 研究语义校准 |
+| Document / stage status | 文档与阶段状态 |
 
 **保留 / Preservation:** 原始英文合同字段、sample payload、历史 Stage 和运行未知状态不被本翻译改变 / Source technical semantics and dated evidence are preserved
 

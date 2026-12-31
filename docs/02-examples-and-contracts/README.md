@@ -12,10 +12,10 @@
 | --- | --- |
 | Machine and capability surfaces | 机器与能力表面 |
 | Active contracts | 现行合同 |
-| Cross-repository handoff | 当前工程合同及其具体边界 |
-| Operator and contribution guidance | 当前工程合同及其具体边界 |
-| Scholarly metadata | 当前工程合同及其具体边界 |
-| Reading path | 当前工程合同及其具体边界 |
+| Cross-repository handoff | 跨仓产物交接 |
+| Operator and contribution guidance | 使用与贡献指引 |
+| Scholarly metadata | 学术元数据 |
+| Reading path | 阅读路径 |
 
 **保留 / Preservation:** 原始英文合同字段、sample payload、历史 Stage 和运行未知状态不被本翻译改变 / Source technical semantics and dated evidence are preserved
 
