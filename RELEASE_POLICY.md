@@ -22,11 +22,11 @@ For current repository truth, follow the repository's native implementation, evi
 
 The repository has a public Zenodo software publication dated **2026-09-16**.
 
-- DOI: `10.5281/zenodo.22791404`
-- DOI resolver: `https://doi.org/10.5281/zenodo.22791404`
+- Software-family concept DOI: [`10.5281/zenodo.22791404`](https://doi.org/10.5281/zenodo.22791404)
+- Initial archived version DOI: [`10.5281/zenodo.22791405`](https://doi.org/10.5281/zenodo.22791405) for `v2026.09-open-research-baseline`
 - Code repository: `https://github.com/lostlight530/auto-doc-engine`
 
-This DOI is an archival publication identifier, not a moving identifier for every later `main` revision. Later repository changes must not be represented as part of the archived publication unless a new archival release explicitly includes them.
+The concept DOI identifies the software family; the version DOI identifies the September 16 archival release. Neither identifies every later `main` revision. Later changes are part of a specific archive only when that archive explicitly includes them.
 
 A future archived release should preserve this record as point-in-time publication history and use its own confirmed release metadata. DOI presence, citation metadata, or archival availability does not by itself establish artifact truth, semantic equivalence, scientific validity, or reproduction.
 
@@ -79,3 +79,17 @@ The November 10 archived repository snapshot is `v2026.11-ten-day-evidence-check
 - Software-family concept DOI: [10.5281/zenodo.22791404](https://doi.org/10.5281/zenodo.22791404)
 
 The Zenodo version record identifies the exact GitHub tag as its source reference. This is an immutable 2026-11-10 snapshot; subsequent changes on `main` are not part of this archive. The concept DOI remains the software-family identifier and is intentionally distinct from the version DOI.
+
+## Additional archived versions (registry read 2026-12-31 UTC)
+
+The [DataCite software-family record](https://api.datacite.org/dois/10.5281/zenodo.22791404) returns ten `HasVersion` relations, including the five additional checkpoint identities below. Each listed version record returned HTTP 200, identifies the same family with `IsVersionOf`, and links its named GitHub tree with `IsSupplementTo`. GitHub's tag-ref API independently returned the listed commit identity for each tag. The issue dates are DataCite `Issued` dates, not GitHub merge times.
+
+| DataCite issued | GitHub release tag | Tagged source commit | Exact version DOI / registration metadata |
+| --- | --- | --- | --- |
+| 2026-10-30 | [`v2026.10-30-evidence-snapshot`](https://github.com/lostlight530/auto-doc-engine/releases/tag/v2026.10-30-evidence-snapshot) | [`fef967f84c3c1c25a014ba5348ffdc268a6dc733`](https://github.com/lostlight530/auto-doc-engine/commit/fef967f84c3c1c25a014ba5348ffdc268a6dc733) | [`10.5281/zenodo.23811383`](https://doi.org/10.5281/zenodo.23811383) · [metadata](https://api.datacite.org/dois/10.5281/zenodo.23811383) |
+| 2026-11-20 | [`v2026.11-twenty-day-evidence-checkpoint`](https://github.com/lostlight530/auto-doc-engine/releases/tag/v2026.11-twenty-day-evidence-checkpoint) | [`815ad2dbf3489d3d11d51fc13b08fc15d7b4bf58`](https://github.com/lostlight530/auto-doc-engine/commit/815ad2dbf3489d3d11d51fc13b08fc15d7b4bf58) | [`10.5281/zenodo.24387210`](https://doi.org/10.5281/zenodo.24387210) · [metadata](https://api.datacite.org/dois/10.5281/zenodo.24387210) |
+| 2026-11-30 | [`v2026.11-30-evidence-checkpoint`](https://github.com/lostlight530/auto-doc-engine/releases/tag/v2026.11-30-evidence-checkpoint) | [`998d2701a522073ad9c7a51a122e945860261cc9`](https://github.com/lostlight530/auto-doc-engine/commit/998d2701a522073ad9c7a51a122e945860261cc9) | [`10.5281/zenodo.24683509`](https://doi.org/10.5281/zenodo.24683509) · [metadata](https://api.datacite.org/dois/10.5281/zenodo.24683509) |
+| 2026-12-10 | [`v2026.12-10-d10-as-of-evidence-checkpoint`](https://github.com/lostlight530/auto-doc-engine/releases/tag/v2026.12-10-d10-as-of-evidence-checkpoint) | [`9a723653db5c81a1aadea58b469ab7f14bff9588`](https://github.com/lostlight530/auto-doc-engine/commit/9a723653db5c81a1aadea58b469ab7f14bff9588) | [`10.5281/zenodo.25039095`](https://doi.org/10.5281/zenodo.25039095) · [metadata](https://api.datacite.org/dois/10.5281/zenodo.25039095) |
+| 2026-12-20 | [`v2026.12-20-d20-as-of-evidence-checkpoint`](https://github.com/lostlight530/auto-doc-engine/releases/tag/v2026.12-20-d20-as-of-evidence-checkpoint) | [`a7940dcf64dd467223ca4596459fc936499025ac`](https://github.com/lostlight530/auto-doc-engine/commit/a7940dcf64dd467223ca4596459fc936499025ac) | [`10.5281/zenodo.25440930`](https://doi.org/10.5281/zenodo.25440930) · [metadata](https://api.datacite.org/dois/10.5281/zenodo.25440930) |
+
+The initial archive's [DataCite record](https://api.datacite.org/dois/10.5281/zenodo.22791405) also returned `IsVersionOf` for the concept DOI. The register reconciles published identifiers and tag references only; archive payload equality, actual scientific rerun and external adoption were not assessed. No publication, metadata change, traffic count or calendar-year closure is implied.
