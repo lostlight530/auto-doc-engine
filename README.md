@@ -316,7 +316,7 @@ python3 core/ro_crate.py output report.md report.html \
   --license MIT
 ```
 
-The exporter emits conservative core RO-Crate metadata
+The exporter emits conservative core RO-Crate metadata; supply `--date-published YYYY-MM-DD` and `--license` for the actual crate to include its specification declaration. Without those publication fields the exporter keeps the 1.3 context and produces partial metadata
 
 It does not claim external validator success, Run Crate conformance, independent reproduction, or scientific validity
 

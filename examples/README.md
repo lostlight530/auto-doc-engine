@@ -157,6 +157,10 @@ python core/ro_crate.py output report.md \
   --license MIT
 ```
 
+For a local filename `report #50%.md`, pass the real filename (shell-quoted) to the CLI; metadata uses `report%20%2350%25.md` as its relative File identifier and `hasPart` target. A literal `%` in a filename is encoded, even when followed by hexadecimal digits. Two distinct files with identical bytes share a digest entity but retain separate File identifiers
+
+The example above produces partial metadata in the 1.3 context. For a published crate, pass its actual `--date-published YYYY-MM-DD` with `--license`; only then is the descriptor's `conformsTo` emitted. Do not use the software-family publication date for a new crate
+
 RO-Crate 1.3 is a real external standard target
 
 File generation does not mean external-validator certification

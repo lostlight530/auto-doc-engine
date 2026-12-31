@@ -62,6 +62,7 @@ def canonical_sha256(value: Any) -> str:
         sort_keys=True,
         separators=(",", ":"),
         default=str,
+        allow_nan=False,
     ).encode("utf-8")
     return "sha256:" + hashlib.sha256(payload).hexdigest()
 
@@ -280,7 +281,9 @@ def build_artifact_record(
     source = Path(source_path)
     if not source.is_file():
         raise ValueError(f"source document does not exist: {source}")
-    text = source.read_text(encoding="utf-8")
+    source_bytes = source.read_bytes()
+    # Preserve text-mode newline handling while binding identity to the raw bytes.
+    text = source_bytes.decode("utf-8").replace("\r\n", "\n").replace("\r", "\n")
     metadata = extract_research_metadata(text)
     derivatives_record = _normalize_derivatives(derivatives)
 
@@ -337,7 +340,13 @@ def build_artifact_record(
         "profile": PROFILE,
         "generated_at": _now(),
         "artifact_id": str(metadata.get("artifact_id") or source.stem),
-        "source_artifact": _file_record("source-document", source),
+        "source_artifact": {
+            "kind": "source-document",
+            "path": str(source),
+            "file_sha256": "sha256:" + hashlib.sha256(source_bytes).hexdigest(),
+            "size_bytes": len(source_bytes),
+            "identity_basis": "runtime-observed-local-bytes",
+        },
         "derivatives": derivatives_record,
         "metadata": core_metadata,
         "declared_authors": authors,
@@ -428,7 +437,7 @@ def write_artifact_record(
                                 dir=str(output_path.parent))
     try:
         with os.fdopen(fd, "w", encoding="utf-8") as handle:
-            handle.write(json.dumps(record, ensure_ascii=False, indent=2) + "\n")
+            handle.write(json.dumps(record, ensure_ascii=False, indent=2, allow_nan=False) + "\n")
             handle.flush()
             os.fsync(handle.fileno())
         os.replace(staged, output_path)

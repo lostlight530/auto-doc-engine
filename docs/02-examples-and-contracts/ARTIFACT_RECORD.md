@@ -316,8 +316,12 @@ The same object mixes different assertion bases: local-file digests use bytes re
 
 ## Source-read and digest boundary / 源文档读取边界
 
-In [`build_artifact_record`](../../core/artifact_record.py), `source.read_text(encoding="utf-8")` supplies the text for metadata extraction and `_validation_summary(source, text)`. The later `source_artifact` call uses `_file_record`: `file_sha256` opens the path separately and `candidate.stat().st_size` obtains filesystem metadata. There is no single captured byte buffer used by those three operations. `canonical_sha256(core_metadata)` instead hashes a selected metadata mapping, not the source artifact bytes
+In [`build_artifact_record`](../../core/artifact_record.py), one `source.read_bytes()` supplies both the source-document SHA-256/size and the UTF-8 text used for metadata extraction and validation. The parsed text retains universal-newline behavior; the digest covers the unchanged byte buffer, including CRLF. The regression in [test_cross_repo_contract.py](../../tests/test_cross_repo_contract.py) replaces the file after metadata extraction and verifies that the record retains the original title, digest and byte count
 
-By contrast, the source-record `_load_json` in [`core/artifact_lineage.py`](../../core/artifact_lineage.py) captures `raw = candidate.read_bytes()` once, decodes that same buffer and hashes it. This is a specific property of the lineage source-record JSON loader, not a guarantee for every referenced local file or the source-document record. The artifact-record builder does not establish an atomic snapshot across its separate filesystem operations
+The lineage source JSON loader also binds parsed metadata to one captured byte buffer. Derivative and separately resolved local reference identities remain separate filesystem observations. `metadata_canonical_sha256` identifies normalized metadata, rather than the source bytes
 
-源文档元数据和诊断依据同次文本读取，后续文件摘要和文件大小由不同调用获得；元数据规范化摘要不是源文件字节摘要；谱系源 JSON 的加载器使用同一个字节缓冲区进行解析和计算摘要，但这一机制不覆盖其他文件引用，不应将其推广为整个产物记录的原子快照；以上是当前源码调用关系，不是生产异常或并发实验记录
+源文档读取、元数据解析、诊断、字节摘要和长度来自同一捕获缓冲区；文本解析沿用通用换行规则，摘要保留原始 CRLF 字节。替换源路径的回归用例验证原始标题、摘要与长度一致；派生及单独引用文件仍各自读取
+
+The normalized-metadata digest and persisted artifact-record JSON reject nonfinite numeric values (`NaN`, `Infinity`, `-Infinity`) rather than serializing them outside the [JSON number grammar, RFC 8259 §6](https://www.rfc-editor.org/rfc/rfc8259#section-6). The writer retains the prior destination on serialization failure. These are explicit error cases; ordinary finite numbers are unchanged
+
+规范化元数据摘要与产物记录JSON拒绝非有限数值；序列化失败保留既有输出，不将 Infinity 或 NaN 写成无效 JSON
