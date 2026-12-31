@@ -252,6 +252,8 @@ uses != evidence sufficiency
 
 导出器以[RO-Crate 1.3 Data Entities](https://www.researchobject.org/ro-crate/specification/1.3/data-entities.html#encoding-file-paths-in-ids)的相对 URI 路径表示 payload，`hasPart` 与 File `@id` 使用同一编码；不同路径各自保留 File 节点，相同内容共享摘要实体，规范化后重复的作者名称共享 Person 节点
 
+[RO-Crate 1.3 根数据对象](https://www.researchobject.org/ro-crate/specification/1.3/root-data-entity.html#direct-properties-of-the-root-data-entity)要求出版日期和许可；局部元数据保留1.3 context，调用者同时声明有效 `date_published` (`YYYY-MM-DD`) 与非空许可时才写规范标识 `conformsTo`，不使用导出时钟代替实际出版日期
+
 `auto-doc-engine/ro-crate` 只是稳定项目 exporter 标识，不是外部 RO-Crate 版本 profile
 
 当前不声称外部 validator 成功、Workflow/Process/Provenance Run Crate conformance 或独立科学复现
