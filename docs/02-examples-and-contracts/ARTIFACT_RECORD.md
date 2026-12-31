@@ -22,18 +22,18 @@
 | Source heading / 英文拥有者章节 | 中文阅读归属 / Chinese meaning |
 | --- | --- |
 | Purpose | 目标 |
-| Stable identifier | 当前工程合同及其具体边界 |
-| Canonical relationship | 当前工程合同及其具体边界 |
-| Example shape | 当前工程合同及其具体边界 |
+| Stable identifier | 稳定标识符 |
+| Canonical relationship | 规范产物关系 |
+| Example shape | 记录结构示例 |
 | Identity semantics | 身份语义 |
 | Assertion-basis semantics | 断言依据语义 |
-| Process disclosure | 当前工程合同及其具体边界 |
-| Reference handling | 当前工程合同及其具体边界 |
-| Dimensional audit coverage | 当前工程合同及其具体边界 |
-| Diagnostics boundary | 当前工程合同及其具体边界 |
-| Reproducibility levels | 当前工程合同及其具体边界 |
-| Standalone use | 当前工程合同及其具体边界 |
-| Relation to artifact lineage and RO-Crate | 当前工程合同及其具体边界 |
+| Process disclosure | 过程披露 |
+| Reference handling | 引用识别与处理 |
+| Dimensional audit coverage | 分维度审计覆盖度 |
+| Diagnostics boundary | 诊断边界 |
+| Reproducibility levels | 可复现性分级 |
+| Standalone use | 独立使用方式 |
+| Relation to artifact lineage and RO-Crate | 与产物血缘及 RO-Crate 的关系 |
 
 **保留 / Preservation:** 原始英文合同字段、sample payload、历史 Stage 和运行未知状态不被本翻译改变 / Source technical semantics and dated evidence are preserved
 

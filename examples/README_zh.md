@@ -155,6 +155,10 @@ python core/ro_crate.py output report.md \
   --license MIT
 ```
 
+本地文件名 `report #50%.md` 按真实名称传入 CLI（shell 中加引号），元数据中的相对 File 标识和 `hasPart` 目标为 `report%20%2350%25.md`；即使百分号后面是十六进制数字，也按文件名中的原始百分号编码；内容相同的两个文件保留独立 File 标识，共享摘要实体
+
+上述命令生成采用 1.3 context 的部分元数据；若 crate 已发布，提供该 crate 真实的 `--date-published YYYY-MM-DD` 和 `--license` 后才生成描述符的 `conformsTo`，不使用软件家族归档发布日期代替当前 crate 的发布日期
+
 RO-Crate 1.3 是真实外部标准目标，生成文件不代表外部 validator 已认证
 
 ## Artifact Record + RO-Crate

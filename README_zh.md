@@ -7,7 +7,11 @@
 
 > AST 驱动的科研文档编译、结构差异证据、有界过程元数据、轻量 artifact record、显式 artifact lineage、维度化审计覆盖、SARIF 交换、可选 RO-Crate 1.3 打包与阶段化仓库维护
 
-[English](README.md) · [架构](docs/01-source-and-explanation/ARCHITECTURE_zh.md) · [科研契约](docs/02-examples-and-contracts/RESEARCH_CONTRACT.md) · [Artifact Record](docs/02-examples-and-contracts/ARTIFACT_RECORD.md) · [Artifact Lineage](docs/02-examples-and-contracts/ARTIFACT_LINEAGE_CONTRACT.md) · [Assertion Basis & Coverage](docs/02-examples-and-contracts/ASSERTION_BASIS_AND_COVERAGE.md) · [过程披露](docs/02-examples-and-contracts/PROCESS_DISCLOSURE.md) · [维护节奏](docs/03-maintenance-and-audit/MAINTENANCE_CADENCE.md) · [文档状态](docs/03-maintenance-and-audit/DOCUMENT_STATUS.md) · [8 月阶段收官](docs/03-maintenance-and-audit/history/STAGE_2026_08_MAINTENANCE.md) · [示例](examples/README_zh.md)
+[English](README.md)
+
+- **专业说明**：[架构](docs/01-source-and-explanation/ARCHITECTURE_zh.md) · [文档目录](docs/README.md) · [示例](examples/README_zh.md)
+- **科研与能力契约**：[科研契约](docs/02-examples-and-contracts/RESEARCH_CONTRACT.md) · [Artifact Record](docs/02-examples-and-contracts/ARTIFACT_RECORD.md) · [Artifact Lineage](docs/02-examples-and-contracts/ARTIFACT_LINEAGE_CONTRACT.md) · [Assertion Basis & Coverage](docs/02-examples-and-contracts/ASSERTION_BASIS_AND_COVERAGE.md) · [过程披露](docs/02-examples-and-contracts/PROCESS_DISCLOSURE.md) · [开放科研](OPEN_RESEARCH.md) · [科研模板](RESEARCH_TEMPLATE.md)
+- **维护与历史**：[维护节奏](docs/03-maintenance-and-audit/MAINTENANCE_CADENCE.md) · [文档状态](docs/03-maintenance-and-audit/DOCUMENT_STATUS.md) · [科研与维护历史索引](historical-audits/RESEARCH_MAINTENANCE_HISTORY_INDEX.md) · [8 月阶段收官](docs/03-maintenance-and-audit/history/STAGE_2026_08_MAINTENANCE.md)
 
 ## 当前定位
 
@@ -235,6 +239,8 @@ RO-Crate 1.3
 ```
 
 项目 record 即使进入 crate，也只是普通项目 payload，不会被伪装成外部标准 profile
+
+默认输出使用 1.3 context，属于部分元数据；仅在调用者提供该 crate 真实的 `--date-published YYYY-MM-DD` 与 `--license` 后才输出规范声明，不推断发布日期
 
 ### 长期阶段展示与版本身份 / Longitudinal stages and fixed release identity
 

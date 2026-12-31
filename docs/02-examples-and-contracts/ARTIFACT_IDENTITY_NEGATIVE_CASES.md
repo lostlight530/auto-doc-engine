@@ -10,9 +10,9 @@
 
 | Source heading / 英文拥有者章节 | 中文阅读归属 / Chinese meaning |
 | --- | --- |
-| Unit of analysis | 当前工程合同及其具体边界 |
-| Falsification cases | 当前工程合同及其具体边界 |
-| Evidence collection protocol | 当前工程合同及其具体边界 |
+| Unit of analysis | 分析单位 |
+| Falsification cases | 反证测试案例 |
+| Evidence collection protocol | 证据采集约定 |
 
 **保留 / Preservation:** 原始英文合同字段、sample payload、历史 Stage 和运行未知状态不被本翻译改变 / Source technical semantics and dated evidence are preserved
 

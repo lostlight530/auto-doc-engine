@@ -23,17 +23,17 @@
 | --- | --- |
 | Thesis | 中心论点 |
 | Stable project identifiers | 稳定项目身份 |
-| Data-binding boundary | 当前工程合同及其具体边界 |
-| Typed Markdown boundary | 当前工程合同及其具体边界 |
-| Structural-change plane | 当前工程合同及其具体边界 |
-| Document graph and metadata | 当前工程合同及其具体边界 |
-| Doctor and SARIF | 当前工程合同及其具体边界 |
-| Synchronization | 当前工程合同及其具体边界 |
-| Artifact-record plane | 当前工程合同及其具体边界 |
-| Assertion-basis plane | 当前工程合同及其具体边界 |
-| Audit-coverage plane | 当前工程合同及其具体边界 |
-| Artifact-lineage plane | 当前工程合同及其具体边界 |
-| RO-Crate plane | 当前工程合同及其具体边界 |
+| Data-binding boundary | 数据绑定边界 |
+| Typed Markdown boundary | 类型化 Markdown 结构边界 |
+| Structural-change plane | 结构变化证据层 |
+| Document graph and metadata | 文档关系图与元数据 |
+| Doctor and SARIF | 文档诊断与 SARIF 交换 |
+| Synchronization | 文档格式同步 |
+| Artifact-record plane | 产物记录层 |
+| Assertion-basis plane | 断言依据层 |
+| Audit-coverage plane | 审计覆盖度层 |
+| Artifact-lineage plane | 产物血缘关系层 |
+| RO-Crate plane | RO-Crate 打包层 |
 
 **保留 / Preservation:** 原始英文合同字段、sample payload、历史 Stage 和运行未知状态不被本翻译改变 / Source technical semantics and dated evidence are preserved
 

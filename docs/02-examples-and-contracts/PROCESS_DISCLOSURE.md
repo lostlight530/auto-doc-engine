@@ -22,14 +22,14 @@
 | Source heading / 英文拥有者章节 | 中文阅读归属 / Chinese meaning |
 | --- | --- |
 | Purpose | 目标 |
-| Assertion basis | 当前工程合同及其具体边界 |
-| Field semantics | 当前工程合同及其具体边界 |
-| Validation behavior | 当前工程合同及其具体边界 |
-| Cross-repository process handoff | 当前工程合同及其具体边界 |
-| Maintenance and document authority | 当前工程合同及其具体边界 |
-| Scientific and authorship boundaries | 当前工程合同及其具体边界 |
-| External calibration | 当前工程合同及其具体边界 |
-| Disclosure is a provenance statement, not an AI detector | 当前工程合同及其具体边界 |
+| Assertion basis | 断言依据 |
+| Field semantics | 字段语义 |
+| Validation behavior | 验证行为 |
+| Cross-repository process handoff | 跨仓过程信息交接 |
+| Maintenance and document authority | 维护与文档权威 |
+| Scientific and authorship boundaries | 科学有效性与作者身份边界 |
+| External calibration | 外部标准校准 |
+| Disclosure is a provenance statement, not an AI detector | 披露是来源过程声明，不是 AI 检测 |
 
 **保留 / Preservation:** 原始英文合同字段、sample payload、历史 Stage 和运行未知状态不被本翻译改变 / Source technical semantics and dated evidence are preserved
 

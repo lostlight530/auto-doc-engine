@@ -11,10 +11,10 @@
 | Source heading / 英文拥有者章节 | 中文阅读归属 / Chinese meaning |
 | --- | --- |
 | Implementation map | 真实代码归属 |
-| Architecture and explanatory documents | 当前工程合同及其具体边界 |
+| Architecture and explanatory documents | 架构与技术说明文档 |
 | How to establish current behavior | 怎样证实当前运行行为 |
 | Engineering evidence boundary | 工程证据边界 |
-| Related long-lived contracts | 当前工程合同及其具体边界 |
+| Related long-lived contracts | 关联的长期契约 |
 
 **保留 / Preservation:** 原始英文合同字段、sample payload、历史 Stage 和运行未知状态不被本翻译改变 / Source technical semantics and dated evidence are preserved
 
