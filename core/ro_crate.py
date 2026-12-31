@@ -30,6 +30,7 @@ import tempfile
 import sys
 from pathlib import Path
 from typing import Iterable, List, Optional, Sequence
+from urllib.parse import quote
 
 RO_CRATE_CONTEXT = "https://w3id.org/ro/crate/1.3/context"
 RO_CRATE_SPEC = "https://w3id.org/ro/crate/1.3"
@@ -102,7 +103,9 @@ def build_ro_crate(
             seen.add(relative)
     normalized.sort(key=lambda item: item[1])
 
-    author_names = [str(author).strip() for author in (authors or []) if str(author).strip()]
+    author_names = list(dict.fromkeys(
+        str(author).strip() for author in (authors or []) if str(author).strip()
+    ))
     author_refs = [{"@id": _person_id(author)} for author in author_names]
 
     root_entity = {
@@ -110,7 +113,7 @@ def build_ro_crate(
         "@type": "Dataset",
         "name": name.strip(),
         "description": description.strip(),
-        "hasPart": [{"@id": relative} for _, relative in normalized],
+        "hasPart": [{"@id": quote(relative, safe="/")} for _, relative in normalized],
     }
     if author_refs:
         root_entity["author"] = author_refs
@@ -131,13 +134,14 @@ def build_ro_crate(
     for author in author_names:
         graph.append({"@id": _person_id(author), "@type": "Person", "name": author})
 
+    emitted_digests = set()
     for path, relative in normalized:
         digest = sha256_file(path)
         digest_id = f"#sha256-{digest}"
         media_type = mimetypes.guess_type(relative)[0] or "application/octet-stream"
         graph.append(
             {
-                "@id": relative,
+                "@id": quote(relative, safe="/"),
                 "@type": "File",
                 "name": path.name,
                 "contentSize": str(path.stat().st_size),
@@ -145,15 +149,17 @@ def build_ro_crate(
                 "identifier": {"@id": digest_id},
             }
         )
-        graph.append(
-            {
-                "@id": digest_id,
-                "@type": "PropertyValue",
-                "name": "SHA-256",
-                "propertyID": "sha256",
-                "value": digest,
-            }
-        )
+        if digest not in emitted_digests:
+            graph.append(
+                {
+                    "@id": digest_id,
+                    "@type": "PropertyValue",
+                    "name": "SHA-256",
+                    "propertyID": "sha256",
+                    "value": digest,
+                }
+            )
+            emitted_digests.add(digest)
 
     return {"@context": RO_CRATE_CONTEXT, "@graph": graph}
 

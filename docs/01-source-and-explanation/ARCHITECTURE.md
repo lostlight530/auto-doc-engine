@@ -280,6 +280,8 @@ uses != evidence sufficiency
 
 `core/ro_crate.py` targets external RO-Crate 1.3 and uses standards-facing JSON-LD for the metadata descriptor, root Dataset, File/Person entities, and SHA-256 PropertyValue records
 
+The exporter encodes relative payload paths as URI references in both `hasPart` and File `@id` (see [RO-Crate 1.3 Data Entities](https://www.researchobject.org/ro-crate/specification/1.3/data-entities.html#encoding-file-paths-in-ids)). Distinct paths remain distinct Files even when their contents share one digest PropertyValue; repeated normalized author names refer to one Person entity
+
 `auto-doc-engine/ro-crate` is only the stable project exporter identity
 
 No external validator, Workflow/Process/Provenance Run Crate conformance, or scientific reproducibility is claimed
