@@ -44,6 +44,8 @@ This class answers three durable questions:
 - [`ARCHITECTURE.md`](./ARCHITECTURE.md) — detailed current architecture, component boundaries, data/control flow, optional-tool boundaries, and cross-repository handoff context.
 - [`ARCHITECTURE_zh.md`](./ARCHITECTURE_zh.md) — Chinese architecture explanation; translation alignment does not mean either document outranks implementation.
 
+- [Homepage illustration](document-artifact-map.svg) — the English/Chinese homepage's conceptual document model, evidence and portable-artifact reading map; the owning source and text below remain the technical references
+
 ## How to establish current behavior
 
 For a concrete capability claim, read in this order:

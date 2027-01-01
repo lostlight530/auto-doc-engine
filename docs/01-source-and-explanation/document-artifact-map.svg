@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="522" viewBox="0 0 1040 522" role="img" aria-labelledby="title description">
+<title id="title">Document compilation and artifact lineage</title><desc id="description">Three connected reading groups: structured data binding and typed Markdown AST; diff, document graph and diagnostics; derivative formats and optional artifact record, declared lineage and RO-Crate packaging. Arrows are reading order, not execution receipts.</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#637e76"/></marker></defs>
+<rect x="1" y="1" width="1038" height="520" rx="22" fill="#f8f6ef" stroke="#c9d1c6"/>
+<text x="34" y="42" fill="#1d6860" font-family="sans-serif" font-size="13" font-weight="700" text-anchor="start">AUTO DOC ENGINE  /  DOCUMENT &amp; ARTIFACT ENGINEERING</text>
+<text x="34" y="76" fill="#142e32" font-family="sans-serif" font-size="27" font-weight="700" text-anchor="start">From structured input to inspectable artifact</text>
+<text x="34" y="102" fill="#46615d" font-family="sans-serif" font-size="15" font-weight="400" text-anchor="start">Conceptual reading path  ·  Optional records and packaging are separately declared</text>
+<text x="34" y="147" fill="#1d6860" font-family="sans-serif" font-size="14" font-weight="700" text-anchor="start">01</text>
+<text x="70" y="147" fill="#142e32" font-family="sans-serif" font-size="20" font-weight="700" text-anchor="start">Document model</text>
+<text x="367" y="147" fill="#1d6860" font-family="sans-serif" font-size="14" font-weight="700" text-anchor="start">02</text>
+<text x="403" y="147" fill="#142e32" font-family="sans-serif" font-size="20" font-weight="700" text-anchor="start">Structural evidence</text>
+<text x="700" y="147" fill="#1d6860" font-family="sans-serif" font-size="14" font-weight="700" text-anchor="start">03</text>
+<text x="736" y="147" fill="#142e32" font-family="sans-serif" font-size="20" font-weight="700" text-anchor="start">Portable output</text>
+<rect x="34" y="171" width="306" height="66" rx="10" fill="#12332f" stroke="#1d6860" stroke-width="1.5"/>
+<text x="50" y="198" fill="#ffffff" font-family="sans-serif" font-size="19" font-weight="700" text-anchor="start">JSON / CSV / YAML</text>
+<text x="50" y="220" fill="#cfe1d4" font-family="sans-serif" font-size="13" font-weight="500" text-anchor="start">Structured source data</text>
+<rect x="34" y="255" width="306" height="66" rx="10" fill="#e6f1eb" stroke="#1d6860" stroke-width="1.5"/>
+<text x="50" y="282" fill="#142e32" font-family="sans-serif" font-size="19" font-weight="700" text-anchor="start">Jinja2 data binding</text>
+<text x="50" y="304" fill="#46615d" font-family="sans-serif" font-size="13" font-weight="500" text-anchor="start">core/renderer.py</text>
+<rect x="34" y="339" width="306" height="66" rx="10" fill="#e6f1eb" stroke="#1d6860" stroke-width="1.5"/>
+<text x="50" y="366" fill="#142e32" font-family="sans-serif" font-size="19" font-weight="700" text-anchor="start">Typed Markdown AST</text>
+<text x="50" y="388" fill="#46615d" font-family="sans-serif" font-size="13" font-weight="500" text-anchor="start">core/ast_engine.py</text>
+<rect x="367" y="171" width="306" height="66" rx="10" fill="#e6f1eb" stroke="#1d6860" stroke-width="1.5"/>
+<text x="383" y="198" fill="#142e32" font-family="sans-serif" font-size="19" font-weight="700" text-anchor="start">Structural changes</text>
+<text x="383" y="220" fill="#46615d" font-family="sans-serif" font-size="13" font-weight="500" text-anchor="start">core/incremental.py</text>
+<rect x="367" y="255" width="306" height="66" rx="10" fill="#e6f1eb" stroke="#1d6860" stroke-width="1.5"/>
+<text x="383" y="282" fill="#142e32" font-family="sans-serif" font-size="19" font-weight="700" text-anchor="start">Document graph + metadata</text>
+<text x="383" y="304" fill="#46615d" font-family="sans-serif" font-size="13" font-weight="500" text-anchor="start">core/cross_ref.py · frontmatter.py</text>
+<rect x="367" y="339" width="306" height="66" rx="10" fill="#e6f1eb" stroke="#1d6860" stroke-width="1.5"/>
+<text x="383" y="366" fill="#142e32" font-family="sans-serif" font-size="19" font-weight="700" text-anchor="start">Doctor + findings</text>
+<text x="383" y="388" fill="#46615d" font-family="sans-serif" font-size="13" font-weight="500" text-anchor="start">core/doctor.py · sarif.py</text>
+<rect x="700" y="171" width="306" height="66" rx="10" fill="#12332f" stroke="#1d6860" stroke-width="1.5"/>
+<text x="716" y="198" fill="#ffffff" font-family="sans-serif" font-size="19" font-weight="700" text-anchor="start">Rendered derivatives</text>
+<text x="716" y="220" fill="#cfe1d4" font-family="sans-serif" font-size="13" font-weight="500" text-anchor="start">core/sync.py</text>
+<rect x="700" y="255" width="306" height="66" rx="10" fill="#fbf0d9" stroke="#9b681d" stroke-width="1.5"/>
+<text x="716" y="282" fill="#142e32" font-family="sans-serif" font-size="19" font-weight="700" text-anchor="start">Artifact record + lineage</text>
+<text x="716" y="304" fill="#46615d" font-family="sans-serif" font-size="13" font-weight="500" text-anchor="start">Optional · artifact_record / artifact_lineage</text>
+<rect x="700" y="339" width="306" height="66" rx="10" fill="#fbf0d9" stroke="#9b681d" stroke-width="1.5"/>
+<text x="716" y="366" fill="#142e32" font-family="sans-serif" font-size="19" font-weight="700" text-anchor="start">RO-Crate 1.3</text>
+<text x="716" y="388" fill="#46615d" font-family="sans-serif" font-size="13" font-weight="500" text-anchor="start">Optional · core/ro_crate.py</text>
+<path d="M187.0 237 L187.0 255" fill="none" stroke="#637e76" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M187.0 321 L187.0 339" fill="none" stroke="#637e76" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M520.0 237 L520.0 255" fill="none" stroke="#637e76" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M520.0 321 L520.0 339" fill="none" stroke="#637e76" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M853.0 237 L853.0 255" fill="none" stroke="#637e76" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#arrow)"/>
+<path d="M853.0 321 L853.0 339" fill="none" stroke="#637e76" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#arrow)"/>
+<path d="M334 147 L361 147" fill="none" stroke="#637e76" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M667 147 L694 147" fill="none" stroke="#637e76" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="34" y="435" width="972" height="57" rx="8" fill="#eef2e9" stroke="#cdd8c5" stroke-width="1.5"/>
+<text x="50" y="459" fill="#1d6860" font-family="sans-serif" font-size="16" font-weight="700" text-anchor="start">Read-only distinction</text>
+<text x="50" y="479" fill="#46615d" font-family="sans-serif" font-size="14" font-weight="400" text-anchor="start">Identity, diagnostics and declared relationships describe different evidence surfaces; optional outputs are not mandatory execution steps.</text>
+</svg>
