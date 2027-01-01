@@ -216,3 +216,7 @@ The scanner is read-only and does not call GitHub, run tests, modify repository 
 Historical Day-N consolidation files are preserved as snapshots and are not current examples/contracts
 
 The shipped paper, project-status and weekly templates emit an `updated` field only when the caller supplies a nonempty `generated_at` date. Missing or null generation dates remain undeclared; the weekly display says not declared. Historical demonstration dates do not become current output defaults.
+
+## Example lifecycle
+
+This folder owns current inspectable usage examples and synthetic fixtures. Update an example when a supported input/output or documented invocation changes, and verify it with the applicable test or actual local run. A generated output or user-provided data is separate from the checked-in example and its presence is not a successful execution receipt.
