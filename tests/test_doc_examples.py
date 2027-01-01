@@ -101,6 +101,30 @@ class ExecutableDocExamplesTests(unittest.TestCase):
         )
 
 
+class ShippedTemplateDateTests(unittest.TestCase):
+    def test_only_declared_generation_dates_are_emitted(self):
+        from core.renderer import DataBindingEngine
+        from core.frontmatter import parse_frontmatter, validate_document
+        engine = DataBindingEngine(str(REPO_ROOT / "templates" / "jinja2"))
+        context = {
+            "paper": {"title": "Test paper", "authors": [], "keywords": [], "abstract": "Abstract"},
+            "project": {"name": "Test project", "status": "active"},
+            "period": "2027-W01", "tasks": [], "avg_progress": 0,
+            "risks": [], "next_plans": [], "findings": [], "claims": [],
+            "milestones": [], "blockers": [], "health_metrics": [],
+        }
+        for template in ("paper_summary.j2", "project_status.j2", "weekly_report.j2"):
+            for unknown in ({}, {"generated_at": ""}, {"generated_at": None}):
+                with self.subTest(template=template, unknown=unknown):
+                    output = engine.render(template, {**context, **unknown})
+                    self.assertNotIn("updated", parse_frontmatter(output))
+                    self.assertFalse([x for x in validate_document(template, output)
+                                      if x.field == "updated"])
+            with self.subTest(template=template, supplied=True):
+                dated = engine.render(template, {**context, "generated_at": "2027-01-01"})
+                self.assertEqual(str(parse_frontmatter(dated)["updated"]), "2027-01-01")
+
+
 if __name__ == '__main__':
     unittest.main()
 

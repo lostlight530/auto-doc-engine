@@ -88,9 +88,9 @@ See [FIRST_BATCH_SPECIFICATION.md](FIRST_BATCH_SPECIFICATION.md) for the complet
 <a id="stage-research-history"></a>
 ## A–L research history / A–L 阶段研究脉络
 
-Read this as a guide to the recorded research, not a list of repository releases or independent reproductions. A–K link to their archived syntheses; L links to the open brief. The 35 historical monthly reconstructions through November and the open December month-to-date record, source registers, reviews, and cross-year syntheses remain separately dated in the [longitudinal index](LONGITUDINAL_INDEX.md)
+Read this as a guide to the recorded research, not a list of repository releases or independent reproductions. A–K link to their archived syntheses; L now links to the post-calendar partial synthesis, with its original brief retained. The 35 historical monthly reconstructions through November and the open December month-to-date record, source registers, reviews, and cross-year syntheses remain separately dated in the [longitudinal index](LONGITUDINAL_INDEX.md)
 
-这是研究脉络导读，不是本仓发布日志，也不代表独立复现实验。A–K 指向已归档的综合，L 指向开放阶段简报；截至 11 月的 35 份月度重建、选源、评审和跨年综合在[纵向索引](LONGITUDINAL_INDEX.md)保留各自日期
+这是研究脉络导读，不是本仓发布日志，也不代表独立复现实验。A–K 指向已归档的综合，L 指向跨年后有边界的综合，原简报保留；截至 11 月的 35 份月度重建、选源、评审和跨年综合在[纵向索引](LONGITUDINAL_INDEX.md)保留各自日期
 
 | Stage / 阶段 | What it records / 记录重点 | Status / 状态 |
 | --- | --- | --- |
@@ -105,7 +105,7 @@ Read this as a guide to the recorded research, not a list of repository releases
 | [I · 2026-Q1](stage-i-2026-q1/STAGE_SYNTHESIS.md) | Pandoc 3.9 WASM and the Typst-template correction / Pandoc 3.9 WASM 与 Typst 模板回归修正 | Archived synthesis / 已归档综合 |
 | [J · 2026-Q2](stage-j-2026-q2/STAGE_SYNTHESIS.md) | CycloneDX serialization alignment and Pandoc writer defaults / CycloneDX 序列化对齐与 Pandoc 输出默认值 | Archived synthesis / 已归档综合 |
 | [K · 2026-Q3](stage-k-2026-q3/STAGE_SYNTHESIS.md) | Pandoc patch, math and XML changes; CycloneDX schema / Pandoc 补丁、数学与 XML 语义及 CycloneDX 模式 | Archived synthesis / 已归档综合 |
-| [L · 2026-Q4](stage-l-2026-q4/STAGE_BRIEF.md) | Pandoc and uv: recorded resolution versus executable environment / Pandoc 与 uv：记录的解析与实际可执行环境 | OPEN / 未到期 |
+| [L · 2026-Q4](stage-l-2026-q4/STAGE_SYNTHESIS.md) | Pandoc and uv: recorded resolution versus executable environment / Pandoc 与 uv：记录的解析与实际可执行环境 | Calendar closed; bounded documentary partial / 日历关闭，研究仍有边界 |
 
 ## Dated annual and cross-year synthesis route (added 2026-10-19)
 
@@ -189,3 +189,24 @@ The January 1 [A1 month-start source carryover](annotations/2027-01-01_A1_MONTH_
 Read the [maintenance cadence](../../docs/03-maintenance-and-audit/MAINTENANCE_CADENCE.md), [independent operating bridge](../../docs/03-maintenance-and-audit/independent-gpt/README.md), [machine configuration](../cadence.yaml), and [date-aware scanner](../../core/maintenance_cadence.py) before actual maintenance. The scanner already determines calendar-month status using the supplied year and month; no year-specific code change or new schedule is necessary. This handoff records no execution or new document source/derivative identity, conversion and lineage evidence
 
 中文：保留 2026 归档与既有 A–L 阶段、来源身份、时间截点；2027 使用原有日期化目录与研究归属，实际任务发生且满足合同后才形成新文件。保留 2026-W53 跨年窗口；不提前生成 2027 日度、周度、月度或阶段产物，不将目录承接、软件发布或后续修正视为 文档来源与派生产物身份、转换及谱系证据 的新验证
+
+## 2027-01-01 current closing routes
+
+[Stage L partial documentary synthesis](stage-l-2026-q4/STAGE_SYNTHESIS.md) · [post-window register](stage-l-2026-q4/SOURCE_OBJECT_REGISTER.md#2027-01-01-end-window-source-reconciliation) · [annual documentary assessment](longitudinal/LONGITUDINAL_SYNTHESIS_2026_2027-01-01.md). The former OPEN remarks above refer to their historical cutoffs. Calendar 2026 has closed; evidence remains bounded.
+
+### Evidence expansions and corrections
+
+The expansion files are source candidates, parallel-proposal reconciliation and dated reviewer ledger supplements, triggered by actual additional evidence, not a periodic task or automatic native admission. Preserve their original producer, event date and source coverage.
+
+- [2026-09-26_QI_STAGE_A_REGISTER_EXPANSION.md](annotations/expansion/2026-09-26_QI_STAGE_A_REGISTER_EXPANSION.md)
+- [2026-10-19_SECOND_PASS_RELEASE_EVIDENCE_CANDIDATES.md](annotations/expansion/2026-10-19_SECOND_PASS_RELEASE_EVIDENCE_CANDIDATES.md)
+- [2026-10-19_STAGE_I_K_UV_ENVIRONMENT_SOURCE_DELTA.md](annotations/expansion/2026-10-19_STAGE_I_K_UV_ENVIRONMENT_SOURCE_DELTA.md)
+- [2026-10-19_UV_RELEASE_ADDITIONAL_SOURCE_CANDIDATES.md](annotations/expansion/2026-10-19_UV_RELEASE_ADDITIONAL_SOURCE_CANDIDATES.md)
+- [stage-f-2025-q2_LEDGER.md](annotations/expansion/stage-f-2025-q2_LEDGER.md)
+- [stage-g-2025-q3_LEDGER.md](annotations/expansion/stage-g-2025-q3_LEDGER.md)
+
+Corrections record an actual factual, method or object-identity reconciliation; they are not routine daily research or historical overwrite.
+
+- [2026-10-28_A1_A2_GIT_TREE_OBJECT_ID_ERRATUM.md](corrections/2026-10-28_A1_A2_GIT_TREE_OBJECT_ID_ERRATUM.md)
+- [CORRECTION_2026-09-21_STAGE_A_METHOD_AMENDMENT.md](corrections/CORRECTION_2026-09-21_STAGE_A_METHOD_AMENDMENT.md)
+- [RECONCILIATION_2026-10-19_STAGE_I_TO_L.md](corrections/RECONCILIATION_2026-10-19_STAGE_I_TO_L.md)

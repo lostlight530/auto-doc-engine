@@ -214,3 +214,5 @@ stage: closed
 The scanner is read-only and does not call GitHub, run tests, modify repository files, or validate science
 
 Historical Day-N consolidation files are preserved as snapshots and are not current examples/contracts
+
+The shipped paper, project-status and weekly templates emit an `updated` field only when the caller supplies a nonempty `generated_at` date. Missing or null generation dates remain undeclared; the weekly display says not declared. Historical demonstration dates do not become current output defaults.
