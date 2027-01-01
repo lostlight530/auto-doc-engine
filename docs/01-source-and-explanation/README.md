@@ -86,3 +86,7 @@ When execution matters, retain the revision, environment, exact command/input, r
 The documents under [`../02-examples-and-contracts/`](../02-examples-and-contracts/) explain how implemented behavior is represented, constrained, transferred, and interpreted. They do not replace source ownership.
 
 The current document taxonomy is routed from [`../README.md`](../README.md). Current maintenance routing is separate under class 03 and should not be treated as the primary description of auto-doc-engine itself.
+
+## Directory-local implementation entry points
+
+[core](../../core/README.md) · [sync](../../sync/README.md) · [templates](../../templates/README.md) · [tests](../../tests/README.md) · [environment script](../../scripts/README.md). These local landing documents explain role and change triggers, not new runtime capability.
