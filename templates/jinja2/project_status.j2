@@ -2,7 +2,8 @@
 title: "{{ project.name }} — Project Status"
 description: "Generated project-status snapshot"
 status: "{{ document_status|default('active', true) }}"
-updated: "{{ generated_at|default('2026-08-23', true) }}"
+{% if generated_at is defined and generated_at %}updated: "{{ generated_at }}"
+{% endif %}
 {% if artifact_id is defined %}artifact_id: "{{ artifact_id }}"
 {% endif %}{% if source_refs is defined %}sources: {{ source_refs|tojson }}
 {% endif %}---

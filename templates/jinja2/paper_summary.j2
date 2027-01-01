@@ -2,7 +2,8 @@
 title: "{{ title|default(paper.title, true) }}"
 description: "Structured research summary generated from declared source data"
 status: "{{ document_status|default('draft', true) }}"
-updated: "{{ generated_at|default('2026-08-23', true) }}"
+{% if generated_at is defined and generated_at %}updated: "{{ generated_at }}"
+{% endif %}
 authors: {{ paper.authors|default([], true)|tojson }}
 sources: {{ source_refs|default([], true)|tojson }}
 {% if artifact_id is defined %}artifact_id: "{{ artifact_id }}"

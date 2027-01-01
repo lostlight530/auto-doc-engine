@@ -2,14 +2,15 @@
 title: "Weekly Report {{ period }}"
 description: "Generated weekly project snapshot"
 status: "{{ document_status|default('active', true) }}"
-updated: "{{ generated_at }}"
+{% if generated_at is defined and generated_at %}updated: "{{ generated_at }}"
+{% endif %}
 {% if artifact_id is defined %}artifact_id: "{{ artifact_id }}"
 {% endif %}{% if source_refs is defined %}sources: {{ source_refs|tojson }}
 {% endif %}---
 
 # Weekly Report {{ period }}
 
-> Generated: {{ generated_at }}
+> Generated: {{ generated_at if generated_at is defined and generated_at else 'not declared' }}
 
 ## Overview
 

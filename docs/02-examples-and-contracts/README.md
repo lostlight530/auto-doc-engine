@@ -117,3 +117,7 @@ For a new integration or research object:
 5. retain revision-matched execution evidence when claiming that generation/validation actually ran.
 
 Current explanatory architecture lives under [`../01-source-and-explanation/`](../01-source-and-explanation/). Maintenance/audit material under class 03 is a separate operational/history layer, not the primary artifact semantics.
+
+## Generated artifacts and retained examples
+
+Keep checked-in examples/configuration distinct from transient output. Generated local files are ignored or cleaned by the existing repository tooling; preserve a deliberately curated evidence artifact separately before cleanup and review its identity and provenance. An ignored local result is not a retained Git or independent execution receipt.

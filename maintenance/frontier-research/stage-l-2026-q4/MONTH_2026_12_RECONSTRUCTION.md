@@ -77,3 +77,7 @@ The preserved [2024 synthesis](../longitudinal/LONGITUDINAL_SYNTHESIS_2024.md) a
 - **文档表示**：Pandoc 3.15的有序元数据与资源目录选择提示，源稿没有变化时，序列化顺序、引用样式或模板仍可能发生变化；应先固定原文、数据和输出目标，再分别改变工具版本、元数据顺序、资源目录，观察引用目标、结构与输出字节以标签源码和固定说明作为机制证据，保留关联PR读取失败，不将发行声明当作端到端复现实测
 
 跨年度发展的主线仍然是科研对象身份、源与建构分离、实际输入与接收验证的递进，而非用仓库PR数量代替外部研究发现本月现有两条前次对象与本次六条新增对象必须在各自证据窗口下理解；同一项目发行、补丁、测试与文档不能累计为独立来源次数本次仅建立源版本身份和方法对照，真正的本地转换、跨平台依赖安装、接收者重演、科学有效性验收均未发生，不提前结束十二月或第四季度
+
+## 2027-01-01 calendar-window reconciliation
+
+December 2026 has ended in Asia/Shanghai. The [source-register successor](SOURCE_OBJECT_REGISTER.md#2027-01-01-end-window-source-reconciliation) records the actual post-close known-stream check; 8 December release objects are retained in the bounded selection. The previous month-to-date record remains unchanged at its recorded cutoff. See [Stage synthesis](STAGE_SYNTHESIS.md) for cross-Part interpretation and [review](RESEARCH_REVIEW.md#2027-01-01-post-window-documentary-review) for limits. This is not a final native monthly execution receipt.

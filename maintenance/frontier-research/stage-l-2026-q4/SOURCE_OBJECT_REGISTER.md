@@ -61,3 +61,14 @@ Continuation after the Dec10 original cutoff `2026-12-10T05:49:36Z` UTC; release
   - S-D27-06-fixed: tag [distribution_database.rs](https://github.com/astral-sh/uv/blob/5fa93ac02c84eea0a6dd6eb672562b94d79a75a6/crates/uv-distribution/src/distribution_database.rs) blob `b5eec317069b798f5acec8b053fe681707a9b6c0`, [stream.rs](https://github.com/astral-sh/uv/blob/5fa93ac02c84eea0a6dd6eb672562b94d79a75a6/crates/uv-extract/src/stream.rs) blob `2635b7bd89393fd07bf448693c6de936b5cb952e`: validation-aware content addressing and conflicting path handling.
 
 [December month-to-date analysis](MONTH_2026_12_RECONSTRUCTION.md) separates the predecessor and successor periods, directly observed source identity, source statement, counterexample interpretation and unperformed runtime checks. No source is made independent merely by multiple related URLs.
+
+## 2027-01-01 end-window source reconciliation
+
+The historical selected-source acquisition ended at `2026-12-27T03:01:25.529Z`. On 2027-01-01 Asia/Shanghai, after the calendar window closed, the connected GitHub read interface queried each named project's `GET /repos/{owner}/{repo}/releases?per_page=30&page=1` and each selected `/releases/tags/{tag}` record. The successor interval is strictly after that acquisition cutoff and before `2026-12-31T16:00:00Z` (2027-01-01 00:00 Asia/Shanghai, end exclusive). Each page returned 30 records and reached earlier than the cutoff; the selected stable, non-draft tag bodies were returned. No later stable release in a checked stream is not evidence of no commits, private/unlisted work or ecosystem activity. This is a bounded known-source publication check, not a comprehensive survey. The original source cutoffs are not overwritten.
+
+| Known stream | Returned | Oldest publication UTC | Newest publication UTC | New eligible stable records |
+| --- | ---: | --- | --- | ---: |
+| [astral-sh/uv releases](https://github.com/astral-sh/uv/releases) | 30 | 2026-09-15T02:19:30Z | 2026-12-17T22:59:47Z | 0 |
+| [jgm/pandoc releases](https://github.com/jgm/pandoc/releases) | 30 | 2024-05-11T21:11:19Z | 2026-12-17T07:29:50Z | 0 |
+
+Exact release-by-tag metadata and nonempty release bodies were reread for 10/10 admitted version records, with stable/non-draft status. The 2 original October records and 8 December records remain identifiable; November monthly objects remain contextual, not newly admitted. No additional stable selected tag occurred in the named streams during the checked interval; existing register identities and counts remain unchanged.

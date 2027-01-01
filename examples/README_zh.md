@@ -198,3 +198,5 @@ stage: closed
 scanner 是只读本地维护证据，不调用 GitHub、不运行测试、不改仓库、不证明科学有效性
 
 历史 Day-N consolidation 文件保留为 snapshots，不是当前示例或 contract
+
+三份内置模板仅在调用方提供非空 `generated_at` 日期时写入 `updated`，缺省、空值或 null 不补造日期，周报显示未声明，历史示例日期不是现行输出默认值

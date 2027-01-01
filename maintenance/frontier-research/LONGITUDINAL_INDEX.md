@@ -7204,3 +7204,7 @@ This is a **later dated registry observation**; all earlier A2 `STAGE_I_NOT_EVID
 - Prior index blob `e3294a15e61b16cd0aeade124ac882e6c41fb527` is a historical pre-write source; index is a current router, not a running scientific study
 - Stage L 2026-Q4 selection, October 19 source cut, November OPEN and native runtime NOT_EXECUTED remain unchanged
 - The Nov10 A2 source blob is pinned above and can be compared against the merged-main file after merge; no future merge is assumed here
+
+## 2027-01-01 post-calendar documentary state
+
+[Stage L synthesis](stage-l-2026-q4/STAGE_SYNTHESIS.md) · [review](stage-l-2026-q4/RESEARCH_REVIEW.md#2027-01-01-post-window-documentary-review) · [2026 assessment](longitudinal/LONGITUDINAL_SYNTHESIS_2026_2027-01-01.md). Calendar closed; documentary partial. Original A1/A2 cutoffs and earlier index assertions remain recoverable. No new Stage M or execution credit.
