@@ -17,6 +17,10 @@
 
 `auto-doc-engine` 把科研文档当成可检查、可追踪、可交接、可维护的研究产物，而不是一段字符串或只有最终 PDF 才算产物
 
+![文档编译与产物结构图：文档模型、结构证据、渲染衍生物及可选记录、关系和 RO-Crate](docs/01-source-and-explanation/document-artifact-map.svg)
+
+**图文阅读入口**：本图对应[架构说明](docs/01-source-and-explanation/ARCHITECTURE_zh.md)，不代表一次运行收据；由[数据绑定](core/renderer.py)与[Typed AST](core/ast_engine.py)进入，[Doctor 检查](core/doctor.py)、[产物记录](core/artifact_record.py)、[声明式 lineage](core/artifact_lineage.py)及[RO-Crate 导出](core/ro_crate.py)各自保留独立证据与可选边界，下方原有文字保留非视觉阅读路径
+
 ```text
 JSON / CSV / YAML
         ↓

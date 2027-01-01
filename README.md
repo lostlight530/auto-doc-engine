@@ -19,6 +19,10 @@
 
 `auto-doc-engine` treats a research document as an inspectable artifact rather than an opaque string or merely a final PDF
 
+![Document compilation and artifact map — document model, structural evidence, rendered derivatives and optional artifact record, lineage and RO-Crate](docs/01-source-and-explanation/document-artifact-map.svg)
+
+**Reading map.** The figure follows the documented [architecture](docs/01-source-and-explanation/ARCHITECTURE.md), not an observed execution. Start at [data binding](core/renderer.py) and the [typed Markdown AST](core/ast_engine.py); inspect [Doctor findings](core/doctor.py), [artifact records](core/artifact_record.py), [declared lineage](core/artifact_lineage.py) and [RO-Crate export](core/ro_crate.py) independently. The detailed text below is the non-visual reading route
+
 ```text
 JSON / CSV / YAML
         ↓
