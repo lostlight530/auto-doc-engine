@@ -1,7 +1,7 @@
 # Security Policy
 
 
-Please report security-sensitive issues privately to the maintainer rather than opening a public issue.
+Please report security-sensitive issues privately to the maintainer through [GitHub Private Vulnerability Reporting](https://github.com/lostlight530/auto-doc-engine/security/advisories/new) rather than opening a public issue.
 
 ### 中文敏感信息与生成产物边界 / Sensitive data in generated artifacts
 
